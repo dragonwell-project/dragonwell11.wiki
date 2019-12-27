@@ -1,17 +1,16 @@
-Welcome to the Alibaba Dragonwell8 wiki!
+Welcome to the Alibaba Dragonwell11 wiki!
 
 [[https://github.com/alibaba/dragonwell8/wiki/images/dragonwell_std_txt_horiz.png]]
 
-Alibaba Dragonwell8 Documentation:
-- [Alibaba Dragonwell8 User Guide](...)
-- [Alibaba Dragonwell8 FAQ](...)
-- [Alibaba Dragonwell8 Release Notes](...)
+Alibaba Dragonwell11 Documentation:
+- [Alibaba Dragonwell11 User Guide](...)
+- [Alibaba Dragonwell11 FAQ](...)
+- [Alibaba Dragonwell11 Release Notes](...)
 
-阿里巴巴Dragonwell8文档:
-- [阿里巴巴Dragonwell8用户指南](...)
-- [阿里巴巴Dragonwell8常见问题](...)
-- [阿里巴巴Dragonwell8发布说明](...)
+阿里巴巴Dragonwell11文档:
+- [阿里巴巴Dragonwell11用户指南](...)
+- [阿里巴巴Dragonwell11常见问题](...)
+- [阿里巴巴Dragonwell11发布说明](...)
 
 Developer Guide
-- [Developer Guide](...)
 - [下载镜像(mirrors for download)](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirrors-for-download))

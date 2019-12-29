@@ -14,4 +14,3 @@ Alibaba Dragonwell11 Documentation:
 
 Developer Guide
 - [mirrors for download(下载镜像)](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F))
-- [Upgrade from Dragonwell8(从Dragonwell8升级)](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F))

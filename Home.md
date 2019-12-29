@@ -13,4 +13,5 @@ Alibaba Dragonwell11 Documentation:
 - [阿里巴巴Dragonwell11常见问题](https://github.com/alibaba/dragonwell11/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell11%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 Developer Guide
-- [下载镜像(mirrors for download)](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirrors-for-download))
+- [mirrors for download(下载镜像)](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirrors-for-download))
+- [Upgrade from Dragonwell8(从Dragonwell8升级)](https://github.com/alibaba/dragonwell11/wiki/Upgrade-from-Dragonwell8-OpenJDK8)

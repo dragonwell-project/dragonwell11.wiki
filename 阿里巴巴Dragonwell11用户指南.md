@@ -9,7 +9,7 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 目前Alibaba Dragonwell 11只支持Linux x86-64平台，您可以通过如下步骤使用Alibaba Dragonwell 11
 ### 安装Alibaba Dragonwell 11
 - 选项 1, 下载预编译的Dragonwell二进制包
-  - 从Alibaba Dragonwell的Github页面下载二进制tar包，链接 https://github.com/alibaba/dragonwell8/releases
+  - 从Alibaba Dragonwell的Github页面下载二进制tar包，链接 https://github.com/alibaba/dragonwell11/releases
   - 将下载下来的tar包解压到目标安装目录即可
 * 选项 2, 使用YUM工具安装
 > (施工中，即将到来)

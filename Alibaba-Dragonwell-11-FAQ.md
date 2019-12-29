@@ -24,7 +24,7 @@ A: Please go to our GitHub page (github.com/alibaba/dragonwell11) to create an i
 
 You may also join the Dingtalk group via below QR code to participate in discussion.
 
-[[/images/dingtalk_group_QR.png|Dragonwell User Support]]
+[[https://github.com/alibaba/dragonwell8/wiki/images/dingtalk_group_QR.png|Dragonwell User Support]]
 
 7. Q: What operating system does Alibaba Dragonwell 11 support?
 

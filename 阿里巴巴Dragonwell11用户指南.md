@@ -26,7 +26,20 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 
 > Download JMC tools: [Linux](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-linux.gtk.x86_64.tar.gz), [OSX](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-macosx.cocoa.x86_64.tar.gz), [Windows](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-win32.win32.x86_64.zip)
 
-使用 JFR Object Profiling 可以分析对象创建的热点路径。这个特性需要在启动阶段使用参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 开启。目前这个特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以使用 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认间隔为1024。
+在启动阶段通过参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 才能开启这个特性。目前这个特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以通过 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认值为1024。
+然后可以通过以下步骤生成记录文件: 
+1. 通过 `jcmd <pid> JFR.start settings=objectProfiling.jfc` 开启一次 JFR 记录, objectProfiling.jfc 需要包含以下内容:
+   ```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="2.0">
+    <event name="jdk.OptoInstanceObjectAllocation">
+      <setting name="enabled">true</setting>
+    </event>
+    <event name="jdk.OptoArrayObjectAllocation">
+      <setting name="enabled">true</setting>
+    </event>
+</configuration>
+   ```
 
 # Serviceability
 1. 迷你Heapdump支持

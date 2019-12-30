@@ -26,7 +26,7 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 
 > Download JMC tools: [Linux](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-linux.gtk.x86_64.tar.gz), [OSX](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-macosx.cocoa.x86_64.tar.gz), [Windows](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-win32.win32.x86_64.zip)
 
-在启动阶段通过参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 才能开启这个特性。目前这个特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以通过 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认值为1024。
+在启动阶段通过参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 开启这个特性。目前该特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以通过 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认值为1024。
 然后可以通过以下步骤生成记录文件: 
 1. 通过 `jcmd <pid> JFR.start settings=ObjectProfiling.jfc name=MyRecording` 开启一次 JFR 记录, ObjectProfiling.jfc 需要包含以下内容: 
 ```
@@ -50,6 +50,9 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 增强 Flame 功能，可以按照对象分配大小计算权重：
 [[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
 
+> 如何打开火焰图:  
+> 1.Go to Window | Show View | Other...  
+> 2.Select Mission Control / Flame View  
 
 # Serviceability
 1. 迷你Heapdump支持

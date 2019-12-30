@@ -43,7 +43,12 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 2. 运行一定时间后, 通过 `jcmd <pid> JFR.stop name=MyRecording filename=dump.jfr` 生成记录文件。  
 
 得到记录文件之后，用户可以通过 JMC 进行对象创建的热点路径分析。为了更直观的分析，我们提供了经过简单增强后的 JMC 构建，效果图如下：
-![](https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab.png)
+增加 Object Profiling Tab：
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab.png | ]]
+
+增强 Flame 功能，可以按照对象分配大小计算权重：
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
+
 
 # Serviceability
 1. 迷你Heapdump支持

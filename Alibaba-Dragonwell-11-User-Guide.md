@@ -26,10 +26,33 @@ Supports RedHat, CentOS, and AliOS only.
 To enable Alibaba Dragonwell JDK for your application, simply set `JAVA_HOME` to point to the installation directory of Alibaba Dragonwell.
 
 # JFR Object Profiling
-> TODO
->
 > Download JMC tools: [Linux](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-linux.gtk.x86_64.tar.gz), [OSX](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-macosx.cocoa.x86_64.tar.gz), [Windows](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-win32.win32.x86_64.zip)
->
+
+Add `-XX:FlightRecorderOptions=sampleobjectallocations=true` to enable this feature. This feature uses the numbers of objects created newly in C2 by the current thread as the basis of sampling, users can use `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` to set the interval, default value is 1024.  
+And generate the JFR dump file by the following steps: 
+1. Use `jcmd <pid> JFR.start settings=ObjectProfiling.jfc name=MyRecording` to start a JFR recording, the following content needs to be contained in ObjectProfiling.jfc: 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="2.0">
+  <event name="jdk.OptoInstanceObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+  <event name="jdk.OptoArrayObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+</configuration>
+```
+2. Use `jcmd <pid> JFR.stop name=MyRecording filename=dump.jfr` to generator JFR dump file.
+
+Users can use JMC to parse the dump file and analyze the hot path of objects created newly. In order to more intuitive analysis，we also provide the JMC builds enhanced by us：  
+
+Add object profiling tab, it's clear to identify the hot objects.
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab.png | ]]
+
+Enhance the function of flame view to support calculating weights by allocation size:
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
+
+
 
 # Serviceability
 1. Mini-Heapdump support

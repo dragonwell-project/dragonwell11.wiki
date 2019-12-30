@@ -25,6 +25,7 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 # JFR Object Profiling
 
 > Download JMC tools: [Linux](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-linux.gtk.x86_64.tar.gz), [OSX](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-macosx.cocoa.x86_64.tar.gz), [Windows](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-win32.win32.x86_64.zip)
+
 使用 JFR Object Profiling 可以分析对象创建的热点路径。这个特性需要在启动阶段使用参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 开启。目前这个特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以使用 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认间隔为1024。
 
 # Serviceability

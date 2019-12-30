@@ -52,7 +52,9 @@ Add object profiling tab, it's clear to identify the hot objects.
 Enhance the function of flame view to support calculating weights by allocation size:
 [[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
 
-
+> How to open flame view:  
+> 1.Go to Window | Show View | Other...  
+> 2.Select Mission Control / Flame View  
 
 # Serviceability
 1. Mini-Heapdump support

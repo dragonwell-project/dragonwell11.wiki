@@ -28,16 +28,21 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 
 在启动阶段通过参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 才能开启这个特性。目前这个特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以通过 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认值为1024。
 然后可以通过以下步骤生成记录文件: 
-1. 通过 `jcmd <pid> JFR.start settings=objectProfiling.jfc` 开启一次 JFR 记录, objectProfiling.jfc 需要包含以下内容:
-> <?xml version="1.0" encoding="UTF-8"?>
-> <configuration version="2.0">
->   <event name="jdk.OptoInstanceObjectAllocation">
->     <setting name="enabled">true</setting>
->   </event>
->   <event name="jdk.OptoArrayObjectAllocation">
->     <setting name="enabled">true</setting>
->   </event>
-> </configuration>
+1. 通过 `jcmd <pid> JFR.start settings=ObjectProfiling.jfc name=MyRecording` 开启一次 JFR 记录, ObjectProfiling.jfc 需要包含以下内容: 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="2.0">
+  <event name="jdk.OptoInstanceObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+  <event name="jdk.OptoArrayObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+</configuration>
+```
+2. 运行一定时间后, 通过 `jcmd <pid> JFR.stop name=MyRecording filename=dump.jfr` 生成记录文件。
+得到记录文件之后，用户可以通过 JMC 进行对象创建的热点路径分析。为了更方便的分析，我们也在文档中提供了经过我们简单增强后的 JMC 构建，效果图如下：
+
 
 # Serviceability
 1. 迷你Heapdump支持

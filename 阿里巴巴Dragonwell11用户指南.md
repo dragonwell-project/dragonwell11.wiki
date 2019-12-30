@@ -51,8 +51,8 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 [[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
 
 > 如何打开火焰图:  
-> 1.Go to Window | Show View | Other...  
-> 2.Select Mission Control / Flame View  
+> 1.窗口 | 显示视图 | 其他...  
+> 2.选择 Mission Control / Flame View  
 
 # Serviceability
 1. 迷你Heapdump支持

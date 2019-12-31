@@ -7,7 +7,7 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 
 # 使用Alibaba Dragonwell 11
 - 从Alibaba Dragonwell的Github页面下载二进制tar包，链接 https://github.com/alibaba/dragonwell11/releases
-> 更多[镜像站点](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F))
+> 更多[下载镜像站点](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F))
 - 将下载下来的tar包解压到目标安装目录即可
 
 ### 为您的Java应用启用Alibaba Dragonwell 11

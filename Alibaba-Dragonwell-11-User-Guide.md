@@ -9,16 +9,8 @@ Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the up
 > Alibaba Dragonwell 11 JDK currently supports Linux/x86_64 platform only.
 
 ### Installation
-Two options to install Alibaba Dragonwell 11 are described below.
-
-- Option 1: Download and install pre-built Alibaba Dragonwell
-  - You may download a pre-built Alibaba Dragonwell JDK from its GitHub page: https://github.com/alibaba/dragonwell11/releases
-  - Uncompress the package to the installation directory.
-- Option 2: Install via YUM
-(Please stay tuned, will be available soon)
-Supports RedHat, CentOS, and AliOS only. 
-  - Add Aliyun's RPM repository to your /etc/repos.d/.
-  - Install Alibaba Dragonwell using YUM: `yum install dragonwell-11`
+- You may download a pre-built Alibaba Dragonwell JDK from its GitHub page: https://github.com/alibaba/dragonwell11/releases
+- Uncompress the package to the installation directory.
 
 ### Enable Alibaba Dragonwell for Java applications.  
 To enable Alibaba Dragonwell JDK for your application, simply set `JAVA_HOME` to point to the installation directory of Alibaba Dragonwell.

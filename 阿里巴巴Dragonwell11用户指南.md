@@ -6,18 +6,10 @@ Alibaba Dragonwell与Java SE标准兼容，目前仅支持 Linux/x86_64平台。
 Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样的licensing。阿里会更紧密地和OpenJDK等开源社区协作， 贡献更多的patches， 促进Java技术的持续发展。
 
 # 使用Alibaba Dragonwell 11
-目前Alibaba Dragonwell 11只支持Linux x86-64平台，您可以通过如下步骤使用Alibaba Dragonwell 11
-### 安装Alibaba Dragonwell 11
-- 选项 1, 下载预编译的Dragonwell二进制包
-  - 从Alibaba Dragonwell的Github页面下载二进制tar包，链接 https://github.com/alibaba/dragonwell11/releases
-  - 将下载下来的tar包解压到目标安装目录即可
-* 选项 2, 使用YUM工具安装
-> (施工中，即将到来)
-> 只适用于RedHat, CentOS和AliOS等系统 
-   * 添加阿里云的RPM仓库到您本地的/etc/repos.d/中
-   * 执行 yum makecache 更新YUM缓存
-   * 使用下面YUM命令安装Dragonwell
-`yum install dragonwell-11`
+- 从Alibaba Dragonwell的Github页面下载二进制tar包，链接 https://github.com/alibaba/dragonwell11/releases
+> 更多[镜像站点](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F))
+- 将下载下来的tar包解压到目标安装目录即可
+
 ### 为您的Java应用启用Alibaba Dragonwell 11
 将您的应用脚本或者环境变量中的JDK目录变量（一般是JAVA_HOME）指向上一步中安装的Alibaba Dragonwell 11目录。
 重启应用以使用Alibaba Dragonwell JDK配置

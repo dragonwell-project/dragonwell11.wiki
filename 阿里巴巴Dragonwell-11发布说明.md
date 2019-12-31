@@ -1,5 +1,8 @@
 # 11.0.5.1-preview
 ```
+openjdk version "11.0.5.1-preview" 2019-12-29
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.5.1-preview+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.5.1-preview+7, mixed mode)
 ```
 ## 特性
 ### JFR 

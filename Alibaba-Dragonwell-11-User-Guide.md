@@ -10,6 +10,7 @@ Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the up
 
 ### Installation
 - You may download a pre-built Alibaba Dragonwell JDK from its GitHub page: https://github.com/alibaba/dragonwell11/releases
+> More [mirror sites](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F)) for download
 - Uncompress the package to the installation directory.
 
 ### Enable Alibaba Dragonwell for Java applications.  

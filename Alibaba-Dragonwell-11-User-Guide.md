@@ -41,7 +41,7 @@ Use `-XX:FlightRecorderOptions=sampleobjectallocations=true` to enable this feat
 ```
 2. Use `jcmd <pid> JFR.stop name=MyRecording filename=dump.jfr` to generate JFR dump file.
 
-Users can use JMC to parse the dump file and analyze the hot path of objects allocation. The profiling results can be shown in our JMC client, we did the following enhancements:
+Users can use JMC to parse the JFR dump file and analyze the hot path of objects allocation. We did the following enhancements in JMC:
 
 Add object profiling tab, used to identify the hot object allocation:
 [[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab.png | ]]

@@ -43,10 +43,10 @@ Use `-XX:FlightRecorderOptions=sampleobjectallocations=true` to enable this feat
 
 Users can use JMC to parse the JFR dump file and analyze the hot path of objects allocation. We did the following enhancements in JMC:
 
-Add object profiling tab, used to identify the hot object allocation:
+Add object profiling tab, used to identify the hot objects frequently allocated in C2 compiler:
 [[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab.png | ]]
 
-Enhance the flame graph view to support calculating weights by allocation size:
+Enhance the flame graph view to support aggregating the allocation thread stacks by allocation size:
 [[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
 
 > How to open flame view:  

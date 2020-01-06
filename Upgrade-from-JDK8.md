@@ -1,8 +1,8 @@
 # Changes should be noticed
 - 
 
-# Libraries/Frameworks that supports JDK-11
-| name | minimum version to support JDK11 |
+# Libraries/Frameworks that supports Dragonwell 11
+| name | minimum version to support Dragonwell 11 |
 | --- | --- |
 | Spring Boot | 2.1.0 |
 | Spring | 5.1 |

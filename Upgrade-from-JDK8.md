@@ -1,4 +1,4 @@
-# Changes should be noticed
+# Changes worth noticing
 - Modularity
 - Removed internal APIs
 - JVM logging

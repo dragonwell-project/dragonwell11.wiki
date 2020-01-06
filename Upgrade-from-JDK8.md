@@ -18,5 +18,7 @@
 | Jetty | 9.4.13 |
 | Netty | 4.1.30 |
 
+> Please let us know if you have more libraries to add here.
+
 # References
 * [From Java8 to Java 11, Stephen Colebourne](https://blog.joda.org/2018/09/from-java-8-to-java-11.html)

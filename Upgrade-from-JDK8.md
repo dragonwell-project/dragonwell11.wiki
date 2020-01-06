@@ -3,6 +3,7 @@
 - Removed internal APIs
 - JVM logging
 - JVM parameters
+- Removal of JavaEE APIs
 
 # Known libraries that support Dragonwell 11
 

@@ -1,0 +1,16 @@
+# Changes should be noticed
+- 
+
+# Libraries/Frameworks that supports JDK-11
+| name | Recommended minimum version to support JDK11 |
+| --- | --- |
+| Spring Boot | 2.1.0 |
+| Spring | 5.1 |
+| Intellij | 2019.1 |
+| Eclipse | 4.9 |
+| Tomcat | 9.0 |
+| Jetty | 9.4.13 |
+| Netty | 4.1.30 |
+
+# References
+* [From Java8 to Java 11, Stephen Colebourne](https://blog.joda.org/2018/09/from-java-8-to-java-11.html)

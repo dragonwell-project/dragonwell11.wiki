@@ -2,7 +2,7 @@
 - 
 
 # Libraries/Frameworks that supports JDK-11
-| name | Recommended minimum version to support JDK11 |
+| name | minimum version to support JDK11 |
 | --- | --- |
 | Spring Boot | 2.1.0 |
 | Spring | 5.1 |

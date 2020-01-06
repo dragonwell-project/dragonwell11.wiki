@@ -4,7 +4,7 @@
 - JVM logging
 - JVM parameters
 
-# Libraries/Frameworks that support Dragonwell 11
+# Known libraries that support Dragonwell 11
 
 > If a software supports Java11, it definitely supports Dragonwell 11
 

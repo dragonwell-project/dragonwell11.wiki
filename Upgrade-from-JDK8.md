@@ -5,6 +5,8 @@
 - JVM parameters
 - Removal of JavaEE APIs
 
+> You can find more information on [JDK11 Release Notes](https://www.oracle.com/technetwork/java/javase/11-relnotes-5012447.html)
+
 # Known libraries that support Dragonwell 11
 
 > If a software supports Java11, it definitely supports Dragonwell 11

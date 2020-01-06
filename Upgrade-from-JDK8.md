@@ -1,9 +1,14 @@
 # Changes should be noticed
-- 
+- Modularity
+- Removed internal APIs
+- JVM logging
+- JVM parameters
 
 # Libraries/Frameworks that support Dragonwell 11
-> Once a software supports Java11, it definitely supports Dragonwell 11
-| name | minimum version to support Dragonwell 11 |
+
+> If a software supports Java11, it definitely supports Dragonwell 11
+
+| name | minimum version |
 | --- | --- |
 | Spring Boot | 2.1.0 |
 | Spring | 5.1 |

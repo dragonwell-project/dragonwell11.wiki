@@ -1,17 +1,17 @@
 # Potential incompatibilities
-- **JDK version changes**\
+- **JDK versions**\
 Since JDK9, new version string schema is introduced by [JEP 223](http://openjdk.java.net/jeps/223), which put changes to `java -version` output and system properties. Some legacy version-checking code may have to be rewritten to support this new schema.
 
 - **Removed internal APIs**\
 [JEP 260](http://openjdk.java.net/jeps/260) has hidden most of the JDK internal APIs from Java developers since JDK9, you may have to adjust your code to adapt, especially for `Unsafe`.
 
-- **GC logging**\
+- **GC log**\
 Command line options and output format of GC logs have changed, tools and libraries depending on GC log format may have to be updated. See [JEP 271](http://openjdk.java.net/jeps/271) for more information
 
 - **Removed JavaEE APIs and CORBA modules**\
 Java EE and CORBA modules have been removed by [JEP 320](http://openjdk.java.net/jeps/320), if your project depends on such APIs, you may want to check [Jarkata EE](https://jakarta.ee/release/) project for upgrading.
 
-- **JDK directory layout changed**\
+- **JDK directory layout**\
 There's no `JDK/jre` directory any more.
 
 > You can find more information on [JDK9 Release Notes](https://www.oracle.com/technetwork/java/javase/9all-relnotes-3704433.html#JSERN109) and [JDK11 Release Notes](https://www.oracle.com/technetwork/java/javase/11-relnotes-5012447.html)

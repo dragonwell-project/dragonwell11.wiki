@@ -11,6 +11,9 @@ Command line options and output format of GC logs have changed, tools and librar
 - **Removed JavaEE APIs and CORBA modules**\
 Java EE and CORBA modules have been removed by [JEP 320](http://openjdk.java.net/jeps/320), if your project depends on such APIs, you may want to check [Jarkata EE](https://jakarta.ee/release/) project for upgrading.
 
+- **JDK directory layout changed**\
+There's no `JDK/jre` directory any more.
+
 > You can find more information on [JDK11 Release Notes](https://www.oracle.com/technetwork/java/javase/11-relnotes-5012447.html)
 
 # Known libraries that support Dragonwell 11
@@ -26,6 +29,11 @@ Java EE and CORBA modules have been removed by [JEP 320](http://openjdk.java.net
 | Tomcat | 9.0 |
 | Jetty | 9.4.13 |
 | Netty | 4.1.30 |
+| Maven | 3.5.0 |
+| Maven compiler plugin | 3.8.0 |
+| Gradle | 5.0 |
+| ASM | 7.0 |
+| Guava | 19.0 |
 
 > Please let us know if you have more libraries to add here.
 

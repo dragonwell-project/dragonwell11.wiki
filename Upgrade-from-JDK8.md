@@ -14,7 +14,7 @@ Java EE and CORBA modules have been removed by [JEP 320](http://openjdk.java.net
 - **JDK directory layout changed**\
 There's no `JDK/jre` directory any more.
 
-> You can find more information on [JDK11 Release Notes](https://www.oracle.com/technetwork/java/javase/11-relnotes-5012447.html)
+> You can find more information on [JDK9 Release Notes](https://www.oracle.com/technetwork/java/javase/9all-relnotes-3704433.html#JSERN109) and [JDK11 Release Notes](https://www.oracle.com/technetwork/java/javase/11-relnotes-5012447.html)
 
 # Known libraries that support Dragonwell 11
 

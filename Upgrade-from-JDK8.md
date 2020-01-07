@@ -1,4 +1,4 @@
-# Changes worth noticing
+# Potential incompatibilities
 - **JDK version changes**\
 Since JDK9, new version string schema is introduced by [JEP 223](http://openjdk.java.net/jeps/223), which put changes to `java -version` output and system properties. Some legacy version-checking code may have to be rewritten to support this new schema.
 
@@ -37,7 +37,7 @@ There's no `JDK/jre` directory any more.
 
 > Please let us know if you have more libraries to add here.
 
-# Tools to help upgrading
+# Tools to help
 - `jdeps` has been included in JDK8 (`jdk8/bin/jdeps`) to help with resolving module dependencies, usage of JDK internal APIs, etc. Please check out [its documentation](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/jdeps.html) for detailed usage.
 - IBM has provided [Migration Toolkit for Application Binaries](https://developer.ibm.com/wasdev/downloads/#asset/tools-Migration_Toolkit_for_Application_Binaries), please checkout this [guide](https://developer.ibm.com/tutorials/migration-to-java-11-made-easy/) for detail steps.
 

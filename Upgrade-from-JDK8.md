@@ -39,7 +39,7 @@ There's no `JDK/jre` directory any more.
 
 # Tools to help
 - `jdeps` has been included in JDK8 (`jdk8/bin/jdeps`) to help with resolving module dependencies, usage of JDK internal APIs, etc. Please check out [its documentation](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/jdeps.html) for detailed usage.
-- IBM has provided [Migration Toolkit for Application Binaries](https://developer.ibm.com/wasdev/downloads/#asset/tools-Migration_Toolkit_for_Application_Binaries), please checkout this [guide](https://developer.ibm.com/tutorials/migration-to-java-11-made-easy/) for detail steps.
+- IBM has provided [Migration Toolkit for Application Binaries](https://developer.ibm.com/wasdev/downloads/#asset/tools-Migration_Toolkit_for_Application_Binaries), please checkout this [guide](https://developer.ibm.com/tutorials/migration-to-java-11-made-easy/) for detailed steps.
 
 # References
 * [From Java8 to Java 11, Stephen Colebourne](https://blog.joda.org/2018/09/from-java-8-to-java-11.html)

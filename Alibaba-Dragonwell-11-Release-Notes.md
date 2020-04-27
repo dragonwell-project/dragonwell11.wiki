@@ -5,8 +5,8 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.7.2+9)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.7.2+9, mixed mode)
 ```
 ## Misc
-[Issue 18](https://github.com/alibaba/dragonwell11/issues/18) Fixed JTreg testing failure caused by JFR object profiling feature
-[Issue 20](https://github.com/alibaba/dragonwell11/issues/20) Upgrade base JDK version to tag `jdk-11.0.7-ga`
+- [Issue 18](https://github.com/alibaba/dragonwell11/issues/18) Fixed JTreg testing failure caused by JFR object profiling feature
+- [Issue 20](https://github.com/alibaba/dragonwell11/issues/20) Upgrade base JDK version to tag `jdk-11.0.7-ga`
 
 # 11.0.5.1-preview
 ```

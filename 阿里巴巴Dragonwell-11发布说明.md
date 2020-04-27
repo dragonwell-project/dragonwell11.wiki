@@ -1,3 +1,13 @@
+# 11.0.7.2
+```
+openjdk version "11.0.7.2" 2020-04-26
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.7.2+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.7.2+9, mixed mode)
+```
+## Misc
+- [Issue 18](https://github.com/alibaba/dragonwell11/issues/18) 修复了JFR object profiling特性造成的JTreg测试失败
+- [Issue 20](https://github.com/alibaba/dragonwell11/issues/20) 升级基础JDK版本到OpenJDK11u版本`jdk-11.0.7-ga`
+
 # 11.0.5.1-preview
 ```
 openjdk version "11.0.5.1-preview" 2019-12-29

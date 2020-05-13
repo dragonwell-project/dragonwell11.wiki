@@ -18,7 +18,7 @@ There's no `JDK/jre` directory any more.
 
 # Known libraries that support Dragonwell 11
 
-> If a software supports Java11, it definitely supports Dragonwell 11
+> If a software supports Java11, it should support Dragonwell 11 as well.
 
 | name | minimum version |
 | --- | --- |

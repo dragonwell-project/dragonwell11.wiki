@@ -1,3 +1,16 @@
+# 11.0.9.4
+```
+openjdk version "11.0.9" 2020-10-20
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.9+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
+```
+## Misc
+- [Issue 28](https://github.com/alibaba/dragonwell11/issues/28) Using GCC9 to compile Dragonwell11
+- [Issue 49](https://github.com/alibaba/dragonwell11/issues/49) Optimizing IdealGraph bit check
+## AARCH64 support
+- Released aarch64 Dragonwell11
+
+
 # 11.0.7.2
 ```
 openjdk version "11.0.7.2" 2020-04-26

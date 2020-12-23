@@ -1,3 +1,20 @@
+
+# 11.0.9.4
+```
+openjdk version "11.0.9" 2020-10-20
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.9+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
+```
+## Misc
+- [Issue 28](https://github.com/alibaba/dragonwell11/issues/28) 使用GCC9编译Dragonwell11以提升性能
+- [Issue 49](https://github.com/alibaba/dragonwell11/issues/49) 优化条件跳转指令生成
+## AARCH64支持
+- 发布了支持aarch64的Dragonwell11
+## GC优化
+- Backport GC working stealing相关优化
+
+
+
 # 11.0.7.2
 ```
 openjdk version "11.0.7.2" 2020-04-26

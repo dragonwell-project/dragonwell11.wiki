@@ -13,7 +13,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
 ## GC优化
 - Backport GC working stealing相关优化
 ## Windows Experimental 版本发布
-- 不支持Drgonwell特有功能(Wisp,JWarmup,Elastic-heap,Multi-tenant), 通过和openjdk相同的质量测试, 未经过生产验证
+- 不支持Drgonwell特有功能(Wisp,JWarmup,Elastic-heap,Multi-tenant), 未经过生产验证
 
 
 # 11.0.7.2

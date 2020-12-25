@@ -12,6 +12,9 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
 ## GC optimizations
 - Backport GC working stealing optimizaitons
 
+## Windows supooort
+- Released binary with Windows support. But this version is EXPERIMENTAL ONLY. Please do not use it in product environment. 
+
 # 11.0.7.2
 ```
 openjdk version "11.0.7.2" 2020-04-26

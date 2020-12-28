@@ -9,6 +9,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
 - [Issue 49](https://github.com/alibaba/dragonwell11/issues/49) Optimizing IdealGraph bit check
 ## AARCH64 support
 - Released aarch64 Dragonwell11
+- The released Dragonwell11 binary was built by GCC9.2.0 with -march=armv8.2. **Please use it on an aarch64 server with arm v8.2 support**.
 ## GC optimizations
 - Backport GC working stealing optimizaitons
 

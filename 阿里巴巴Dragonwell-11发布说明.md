@@ -10,6 +10,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
 - [Issue 49](https://github.com/alibaba/dragonwell11/issues/49) 优化条件跳转指令生成
 ## AARCH64支持
 - 发布了支持aarch64的Dragonwell11
+- 发布的aarch64版Dragonwell11使用gcc9.2.0编译，并添加了-march=armv8.2。**请在支持ARMv8.2指令集的机器上运行**
 ## GC优化
 - Backport GC working stealing相关优化
 ## Windows Experimental 版本发布

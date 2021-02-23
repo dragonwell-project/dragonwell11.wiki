@@ -4,9 +4,9 @@ You may [raise a Dragonwell 11 bug](https://github.com/alibaba/dragonwell11/issu
 
 | Image:Tag | arch | OS | slim? |
 |---|---|---|---|
+| registry.cn-shanghai.aliyuncs.com/dragonwell/dragonwell11:11.0.9.4-GA_alpine_x86_64 | x86_64 | alphine | No|
 | registry.cn-shanghai.aliyuncs.com/dragonwell/dragonwell11:11.0.7.2-GA_alpine_x86_64 | x86_64 | alphine | No|
-| registry.cn-shanghai.aliyuncs.com/dragonwell/dragonwell11:11.0.5.1-preview_alpine_x86_64 | x86_64 | alpine | No |
-
+| registry.cn-shanghai.aliyuncs.com/dragonwell/dragonwell11:11.0.5.1-preview_alpine_x86_64 | x86_64 | alphine | No |
 
 # Pull the image
 For example:

@@ -3,10 +3,9 @@
 ```
 ..
 ```
-## Alpine linux x86-64平台支持
-- Backport Portola项目，发布了支持Alpine linux x86-64平台的Dragonwell11版本
-- 编译基于musl的Alpine linux x86-64 Dragonwell11 JDK，请使用(https://github.com/dragonwell-releng/dragonwell11-occlum-release)所提供的编译脚本
-..
+## Alpine Linux x86-64平台支持
+- Backport Portola项目，发布了支持Alpine Linux x86-64平台的Dragonwell11版本
+- 编译基于musl的Alpine Linux x86-64 Dragonwell11 JDK，请使用(https://github.com/dragonwell-releng/dragonwell11-occlum-release)所提供的编译脚本
 
 # 11.0.9.4
 ```

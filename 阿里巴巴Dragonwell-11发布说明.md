@@ -1,7 +1,9 @@
 
 # 11.0.10.5
 ```
-施工中
+openjdk version "11.0.10" 2021-01-19
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.10+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.10+0, mixed mode)
 ```
 ## Alpine Linux x86-64平台支持
 - [Issue 56](https://github.com/alibaba/dragonwell11/issues/56) Backport Portola项目，发布了支持Alpine Linux x86-64平台的Dragonwell11版本

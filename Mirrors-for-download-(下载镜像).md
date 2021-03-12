@@ -1,13 +1,13 @@
 If you are suffering from a slow network, the following mirrors might help.
 
-# 11.0.9.4-GA
+# 11.0.10.5-GA
 
 | File name | China mainland | United States |
 |---|---|---|
-| Alibaba_Dragonwell_11.0.10.5_linux_aarch64.tar.gz | [download]() | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_linux_aarch64.tar.gz) |
-| Alibaba_Dragonwell_11.0.10.5_alpine-linux_x64.tar.gz | [download]() | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_alpine-linux_x64.tar.gz) |
-| Alibaba_Dragonwell_11.0.10.5_linux_x64.tar.gz | [download]() | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_linux_x64.tar.gz) |
-| Alibaba_Dragonwell_11.0.10.5_windows_x64.zip | [download]() | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_windows_x64.zip) |
+| Alibaba_Dragonwell_11.0.10.5_linux_aarch64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/aarch64/Alibaba_Dragonwell_11.0.10.5_linux_aarch64.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_linux_aarch64.tar.gz) |
+| Alibaba_Dragonwell_11.0.10.5_alpine-linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/x64/Alibaba_Dragonwell_11.0.10.5_alpine-linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_alpine-linux_x64.tar.gz) |
+| Alibaba_Dragonwell_11.0.10.5_linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/x64/Alibaba_Dragonwell_11.0.10.5_linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_linux_x64.tar.gz) |
+| Alibaba_Dragonwell_11.0.10.5_windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/x64/Alibaba_Dragonwell_11.0.10.5_windows_x64.zip) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/Alibaba_Dragonwell_11.0.10.5_windows_x64.zip) |
 > [SHA256 checksum](https://github.com/alibaba/dragonwell11/releases/tag/dragonwell-11.0.10.5_jdk-11.0.10-ga)
 
 # 11.0.9.4-GA

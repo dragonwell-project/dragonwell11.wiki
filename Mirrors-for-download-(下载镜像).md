@@ -4,6 +4,15 @@ If you are suffering from a slow network, the following mirrors might help.
 
 | File name | China mainland | United States |
 |---|---|---|
+| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/aarch64/OpenJDK11U-jdk_aarch64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | |
+| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/x64/OpenJDK11U-jdk_x64_alpine-linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | |
+| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/x64/OpenJDK11U-jdk_x64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | |
+| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/windows/OpenJDK11U-jdk_x64_windows_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.zip) | |
+
+# 11.0.9.4-GA
+
+| File name | China mainland | United States |
+|---|---|---|
 |Alibaba_Dragonwell_11.0.9.4_linux_x64.tar.gz  | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.9.4_GA/linux/x86_64/Alibaba_Dragonwell_11.0.9.4_linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.9.4_jdk-11.0.9-ga/OpenJDK11U-jdk_x64_linux_dragonwell_dragonwell-11.0.9.4_11.0.9_0.tar.gz) |
 |Alibaba_Dragonwell_11.0.9.4_linux_aarch64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.9.4_GA/linux/aarch64/Alibaba_Dragonwell_11.0.9.4_linux_aarch64.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.9.4_jdk-11.0.9-ga/OpenJDK11U-jdk_aarch64_linux_dragonwell_dragonwell-11.0.9.4_11.0.9_0.tar.gz) |
 |Alibaba_Dragonwell_11.0.9.4_windows_x64 | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.9.4_GA/windows/x86/Alibaba_Dragonwell_11.0.9.4_windows_x64.zip) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.9.4_jdk-11.0.9-ga/OpenJDK11U-jdk_x64_windows_dragonwell_dragonwell-11.0.9.4_11.0.9_0.zip) |

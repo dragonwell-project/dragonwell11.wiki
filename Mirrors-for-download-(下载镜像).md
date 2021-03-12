@@ -4,10 +4,11 @@ If you are suffering from a slow network, the following mirrors might help.
 
 | File name | China mainland | United States |
 |---|---|---|
-| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/aarch64/OpenJDK11U-jdk_aarch64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | |
-| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/x64/OpenJDK11U-jdk_x64_alpine-linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | |
-| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/x64/OpenJDK11U-jdk_x64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | |
-| | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/windows/OpenJDK11U-jdk_x64_windows_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.zip) | |
+| OpenJDK11U-jdk_aarch64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/aarch64/OpenJDK11U-jdk_aarch64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/OpenJDK11U-jdk_aarch64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) |
+| OpenJDK11U-jdk_x64_alpine-linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/x64/OpenJDK11U-jdk_x64_alpine-linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/OpenJDK11U-jdk_x64_alpine-linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) |
+| OpenJDK11U-jdk_x64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/linux/x64/OpenJDK11U-jdk_x64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/OpenJDK11U-jdk_x64_linux_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.tar.gz) |
+| OpenJDK11U-jdk_x64_windows_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/11.0.10.5_GA/windows/OpenJDK11U-jdk_x64_windows_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.zip) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.10.5_jdk-11.0.10-ga/OpenJDK11U-jdk_x64_windows_dragonwell_dragonwell-11.0.10.5_11.0.10-ga.zip) |
+> [SHA256 checksum](https://github.com/alibaba/dragonwell11/releases/tag/dragonwell-11.0.10.5_jdk-11.0.10-ga)
 
 # 11.0.9.4-GA
 

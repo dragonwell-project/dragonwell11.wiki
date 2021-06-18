@@ -1,6 +1,6 @@
 # 11.0.11.6 (to be released)
 
-## ZGC Production-ready Enhancement:
+## ZGC Production-ready Enhancement
 - Backporting production-ready features for ZGC:
   - Redesign C2 load barrier;
   - Class unloading (`ClassUnloading` is available);

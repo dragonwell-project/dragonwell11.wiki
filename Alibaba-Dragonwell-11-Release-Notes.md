@@ -12,7 +12,7 @@
 - Reserve memory space to avoid OOM (`ZRelocationReservePercent`);
 - High usage limitation for heaps (`ZHighUsagePercent`);
 - Adjustable medium object size limitation (`ZMediumObjectUpperBound`).
-- C2: Eliminate continuous uncommon traps in CallSite::<init> during execution since any CallSite.target updates from byte code are compiled into uncommon traps.
+- C2: Eliminate continuous uncommon traps in CallSite::init during execution.
 
 
 # 11.0.10.5

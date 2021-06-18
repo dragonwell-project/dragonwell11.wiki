@@ -1,6 +1,6 @@
 # 11.0.11.6 (to be released)
 
-## 生产就绪ZGC:
+## ZGC生产就绪
 - ZGC代码移植:
   - C2读屏障重构;
   - 类卸载 (`ClassUnloading`可用);

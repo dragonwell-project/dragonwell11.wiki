@@ -13,7 +13,7 @@
 - High usage limitation for heaps (`ZHighUsagePercent`);
 - Adjustable medium object size limitation (`ZMediumObjectUpperBound`).
 
-# C2 Optimization
+## C2 Optimization
 - C2: Eliminate continuous uncommon traps in CallSite::init during execution.
 
 

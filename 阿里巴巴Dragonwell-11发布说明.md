@@ -12,6 +12,8 @@
 - 预留空间：避免并发转移引发的OOM (`ZRelocationReservePercent`);
 - 堆的高水位限制 (`ZHighUsagePercent`);
 - 可调节的中等对象上限 (`ZMediumObjectUpperBound`).
+
+## C2优化
 - C2: 消除在CallSite::init中连续发生的uncommon traps.
 
 # 11.0.10.5

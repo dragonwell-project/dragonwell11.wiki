@@ -1,3 +1,17 @@
+# 11.0.11.6 (to be released)
+
+## 生产就绪ZGC:
+- ZGC代码移植:
+  - C2读屏障重构;
+  - 类卸载 (`ClassUnloading`可用);
+  - 归还无用内存 (`ZUncommit` / `ZUncommitDelay` / `SoftMaxHeapSize`);
+  - 支持16TB大堆与8MB小堆;
+  - Pre-touch并行化; 
+  - 提高分配并发度;
+  - JFR事件;
+- 预留空间：避免并发转移引发的OOM (`ZRelocationReservePercent`);
+- 堆的高水位限制 (`ZHighUsagePercent`);
+- 可调节的中等对象上限 (`ZMediumObjectUpperBound`).
 
 # 11.0.10.5
 ```

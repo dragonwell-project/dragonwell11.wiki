@@ -1,3 +1,19 @@
+# 11.0.11.6 (to be released)
+
+## ZGC Production-ready Enhancement:
+- Backporting production-ready features for ZGC
+  - Redesign C2 load barrier;
+  - Class unloading (`ClassUnloading` is available);
+  - Uncommit unused memory (`ZUncommit` / `ZUncommitDelay` / `SoftMaxHeapSize`);
+  - Huge and tiny heaps (8MB~16TB);
+  - Parallel heap pre-touching; 
+  - Improved allocation concurrency;
+  - JFR events;
+- Reserve memory space to avoid OOM (`ZRelocationReservePercent`);
+- High usage limitation for heaps (`ZHighUsagePercent`);
+- Adjustable medium object size limitation (`ZMediumObjectUpperBound`).
+
+
 # 11.0.10.5
 ```
 openjdk version "11.0.10" 2021-01-19

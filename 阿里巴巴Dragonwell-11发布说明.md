@@ -1,4 +1,10 @@
-# 11.0.11.6 (即将发布)
+# 11.0.11.6
+
+```
+openjdk version "11.0.11" 2021-04-20
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.11+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
+```
 
 ## ZGC生产就绪
 - ZGC代码移植:

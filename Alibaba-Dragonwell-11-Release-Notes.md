@@ -1,4 +1,4 @@
-# 11.0.11.6 (to be released)
+# 11.0.11.6
 
 ## ZGC Production-ready Enhancement
 - Backporting production-ready features for ZGC:

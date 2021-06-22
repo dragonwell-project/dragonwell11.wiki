@@ -4,10 +4,10 @@ If you are suffering from a slow network, the following mirrors might help.
 
 | File name | China mainland | United States |
 |---|---|---|
-| Alibaba_Dragonwell_11.0.11.6_aarch64_linux.tar.gz | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_aarch64_linux.tar.gz) | |
-| Alibaba_Dragonwell_11.0.11.6_x64_alpine-linux.tar.gz | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_x64_alpine-linux.tar.gz) | |
-| Alibaba_Dragonwell_11.0.11.6_x64_linux.tar.gz | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_x64_linux.tar.gz) | |
-| Alibaba_Dragonwell_11.0.11.6_x64_windows.zip | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_x64_windows.zip) | |
+| Alibaba_Dragonwell_11.0.11.6_aarch64_linux.tar.gz | | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_aarch64_linux.tar.gz) |
+| Alibaba_Dragonwell_11.0.11.6_x64_alpine-linux.tar.gz | | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_x64_alpine-linux.tar.gz) |
+| Alibaba_Dragonwell_11.0.11.6_x64_linux.tar.gz | | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_11.0.11.6_x64_windows.zip | | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.11.6_jdk-11.0.11-ga/Alibaba_Dragonwell_11.0.11.6_x64_windows.zip) |
 
 # 11.0.10.5-GA
 

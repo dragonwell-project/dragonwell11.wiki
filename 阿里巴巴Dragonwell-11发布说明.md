@@ -23,6 +23,9 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ## JIT优化
 - C2: 消除在CallSite::init中连续发生的uncommon traps.
 
+## 序列化优化
+- 优化Java ObjectStream序列化，通过`-Dcom.alibaba.enableFastSerialization=true`开启
+
 # 11.0.10.5
 ```
 openjdk version "11.0.10" 2021-01-19

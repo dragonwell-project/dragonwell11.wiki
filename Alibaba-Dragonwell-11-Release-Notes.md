@@ -21,7 +21,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 - Class unloading frequency (`ZUnloadClassesFrequency`).
 
 ## JIT Optimization
-- C2: Eliminate continuous uncommon traps in CallSite::init during execution.
+- [issue 107](https://github.com/alibaba/dragonwell11/issues/107) Backport: Eliminate continuous uncommon traps in CallSite::init during execution.
 
 
 # 11.0.10.5

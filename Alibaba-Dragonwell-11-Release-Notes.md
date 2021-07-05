@@ -6,7 +6,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.11+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ```
 
-# GC
+## GC
 - [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC options and ZGC JFR events become production-ready features 
 - [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): Fix an assertion failure on ZGC class unloading
 

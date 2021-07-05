@@ -22,7 +22,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 |            | ZProactive                | 主动触发GC                                          |
 |            | SoftMaxHeapSize           | 最大堆容量的软限制 (manageable选项)                 |
 |            | ZHighUsagePercent         | 超过高水位百分比则触发GC                            |
-| *Other*      | ZPath                     | 支持Java堆的临时文件的路径                          |
+| *其他*      | ZPath                     | 支持Java堆的临时文件的路径                          |
 |            | ZFragmentationLimit       | 最大允许的垃圾占比                                  |
 |            | ZMarkStackSpaceLimit      | 标记站对最大空间                                    |
 |            | ZRelocationReservePercent | 预留给转移对象的堆空间比例  (防止意外的OOM)         |

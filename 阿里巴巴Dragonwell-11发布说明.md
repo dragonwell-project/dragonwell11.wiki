@@ -10,6 +10,26 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 - [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC选项和ZGC的JFR事件成为生产就绪的特性 
 - [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): 修复ZGC类卸载的assertion错误
 
+
+
+| Type       | Option                    | Description                                         |
+| ---------- | ------------------------- | --------------------------------------------------- |
+| *内存归还* | ZUncommit                 | 归还无用内存                                        |
+|            | ZUncommitDelay            | 归还一段时间未使用的内存（单位：秒）                |
+| *类卸载*   | ZUnloadClassesFrequency   | 每N个ZGC周期执行一次类卸载（设置为0则不执行类卸载） |
+| *GC触发时机* | ZAllocationSpikeTolerance | 分配毛刺容忍比率（数值越大，触发时机越早）          |
+|            | ZCollectionInterval       | 固定时间触发一次GC（单位：秒）                      |
+|            | ZProactive                | 主动触发GC                                          |
+|            | SoftMaxHeapSize           | 最大堆容量的软限制 (manageable选项)                 |
+|            | ZHighUsagePercent         | 超过高水位百分比则触发GC                            |
+| *Other*      | ZPath                     | 支持Java堆的临时文件的路径                          |
+|            | ZFragmentationLimit       | 最大允许的垃圾占比                                  |
+|            | ZMarkStackSpaceLimit      | 标记站对最大空间                                    |
+|            | ZRelocationReservePercent | 预留给转移对象的堆空间比例  (防止意外的OOM)         |
+|            | ZMediumObjectUpperBound   | ZGC中等页面内的对象大小上限                         |
+
+
+
 # 11.0.11.6
 
 ```

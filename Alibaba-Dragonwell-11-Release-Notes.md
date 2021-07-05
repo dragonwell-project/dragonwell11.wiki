@@ -8,7 +8,24 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 
 ## GC
 - [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC options and ZGC JFR events become production-ready features 
-- [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): Fix an assertion failure on ZGC class unloading
+- [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): Fix an assertion failure in ZGC class unloading
+
+### ZGC Options
+| Type              | Option                    | Description                                                  |
+| ----------------- | ------------------------- | ------------------------------------------------------------ |
+| Memory Uncommit   | ZUncommit                 | Uncommit unused memory                                       |
+|                   | ZUncommitDelay            | Uncommit memory if it has been unused for the specified amount of time (in seconds) |
+| Class Unloading   | ZUnloadClassesFrequency   | Unload the classes every Nth ZGC cycle. (Set to zero to disable class unloading.) |
+| GC Trigger Timing | ZAllocationSpikeTolerance | Allocation spike tolerance factor                            |
+|                   | ZCollectionInterval       | Force GC at a fixed time interval (in seconds)               |
+|                   | ZProactive                | Enable proactive GC cycles                                   |
+|                   | SoftMaxHeapSize           | Soft limit for maximum heap size (manageable option)         |
+|                   | ZHighUsagePercent         | Percentage of heap usage for ZGC high usage rule             |
+| Other             | ZPath                     | Filesystem path for Java heap backing storage                |
+|                   | ZFragmentationLimit       | Maximum allowed heap fragmentation                           |
+|                   | ZMarkStackSpaceLimit      | Maximum number of bytes allocated for mark stacks            |
+|                   | ZRelocationReservePercent | Percentage of total heap size reserved for relocation. (To prevent accidental OOM) |
+|                   | ZMediumObjectUpperBound   | Upper bound of the object size in ZGC medium page            |
 
 # 11.0.11.6
 

@@ -10,8 +10,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 - [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC选项和ZGC的JFR事件成为生产就绪的特性 
 - [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): 修复ZGC类卸载的assertion错误
 
-
-
+ZGC选项
 | Type       | Option                    | Description                                         |
 | ---------- | ------------------------- | --------------------------------------------------- |
 | *内存归还* | ZUncommit                 | 归还无用内存                                        |

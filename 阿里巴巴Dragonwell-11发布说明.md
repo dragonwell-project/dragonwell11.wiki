@@ -1,3 +1,15 @@
+# 11.0.11.7
+
+```
+openjdk version "11.0.11" 2021-04-20
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.11+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
+```
+
+## GC
+- [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC选项和ZGC的JFR事件成为生产就绪的特性 
+- [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): 修复ZGC类卸载的assertion错误
+
 # 11.0.11.6
 
 ```

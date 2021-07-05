@@ -13,15 +13,15 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ### ZGC Options
 | Type              | Option                    | Description                                                  |
 | ----------------- | ------------------------- | ------------------------------------------------------------ |
-| Memory Uncommit   | ZUncommit                 | Uncommit unused memory                                       |
+| _Memory Uncommit_   | ZUncommit                 | Uncommit unused memory                                       |
 |                   | ZUncommitDelay            | Uncommit memory if it has been unused for the specified amount of time (in seconds) |
-| Class Unloading   | ZUnloadClassesFrequency   | Unload the classes every Nth ZGC cycle. (Set to zero to disable class unloading.) |
-| GC Trigger Timing | ZAllocationSpikeTolerance | Allocation spike tolerance factor                            |
+| _Class Unloading_   | ZUnloadClassesFrequency   | Unload the classes every Nth ZGC cycle. (Set to zero to disable class unloading.) |
+| _GC Trigger Timing_ | ZAllocationSpikeTolerance | Allocation spike tolerance factor                            |
 |                   | ZCollectionInterval       | Force GC at a fixed time interval (in seconds)               |
 |                   | ZProactive                | Enable proactive GC cycles                                   |
 |                   | SoftMaxHeapSize           | Soft limit for maximum heap size (manageable option)         |
 |                   | ZHighUsagePercent         | Percentage of heap usage for ZGC high usage rule             |
-| Other             | ZPath                     | Filesystem path for Java heap backing storage                |
+| _Other_             | ZPath                     | Filesystem path for Java heap backing storage                |
 |                   | ZFragmentationLimit       | Maximum allowed heap fragmentation                           |
 |                   | ZMarkStackSpaceLimit      | Maximum number of bytes allocated for mark stacks            |
 |                   | ZRelocationReservePercent | Percentage of total heap size reserved for relocation. (To prevent accidental OOM) |

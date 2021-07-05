@@ -1,3 +1,15 @@
+# 11.0.11.7
+
+```
+openjdk version "11.0.11" 2021-04-20
+OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.11+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
+```
+
+# GC
+- [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC options and ZGC JFR events become production-ready features 
+- [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): Fix an assertion failure on ZGC class unloading
+
 # 11.0.11.6
 
 ```
@@ -6,7 +18,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.11+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ```
 
-## ZGC Production-ready Enhancement
+## GC
 - Backporting production-ready features for ZGC:
   - Redesign C2 load barrier;
   - Class unloading (`ClassUnloading` is available);

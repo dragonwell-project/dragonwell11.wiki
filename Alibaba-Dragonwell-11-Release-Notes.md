@@ -26,7 +26,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 |                   | ZMarkStackSpaceLimit      | Maximum number of bytes allocated for mark stacks            |
 |                   | ZRelocationReservePercent | Percentage of total heap size reserved for relocation. (To prevent accidental OOM) |
 |                   | ZMediumObjectUpperBound   | Upper bound of the object size in ZGC medium page            |
-|                   | ZStatisticsInterval       | Time between statistics print outs (in seconds)              |
+|                   | ZStatisticsInterval       | Time between statistics print outs (in seconds) (with -XX:+UnlockDiagnosticVMOptions)             |
 
 # 11.0.11.6
 

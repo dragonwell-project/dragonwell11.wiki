@@ -26,6 +26,7 @@ ZGC选项
 |            | ZMarkStackSpaceLimit      | 标记站对最大空间                                    |
 |            | ZRelocationReservePercent | 预留给转移对象的堆空间比例  (防止意外的OOM)         |
 |            | ZMediumObjectUpperBound   | ZGC中等页面内的对象大小上限                         |
+|            | ZStatisticsInterval       | ZGC统计信息输出间隔时间（需打开UnlockDiagnosticVMOptions）              |
 
 
 

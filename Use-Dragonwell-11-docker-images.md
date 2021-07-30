@@ -4,6 +4,8 @@ You may [raise a Dragonwell 11 bug](https://github.com/alibaba/dragonwell11/issu
 
 | Image:Tag | arch | OS | slim? |
 |---|---|---|---|
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-11.0.11.7_jdk-11.0.11-ga | x86_64 | centos | No |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-11.0.11.7_jdk-11.0.11-ga | aarch64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:11.0.10.5-GA | x86_64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:11.0.10.5-GA | aarch64 | centos | No |
 | registry.cn-shanghai.aliyuncs.com/dragonwell/dragonwell11:11.0.9.4-GA_alpine_x86_64 | x86_64 | alphine | No|

@@ -5,6 +5,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.12.8+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.12.8+0, mixed mode)
 ```
 ## GC
+- [Issue 133](https://github.com/alibaba/dragonwell11/issues/133): GarbageCollectorMXBean reports both ZGC cycles and pauses
 
 # 11.0.11.7
 

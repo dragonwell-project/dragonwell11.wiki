@@ -62,6 +62,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ## JIT Optimization
 - [issue 107](https://github.com/alibaba/dragonwell11/issues/107) Backport: Eliminate continuous uncommon traps in CallSite::init during execution.
 
+## Serialization
+- Optimize Java ObjectStream serialization performance. Enabled by `-Dcom.alibaba.enableFastSerialization=true`
 
 # 11.0.10.5
 ```

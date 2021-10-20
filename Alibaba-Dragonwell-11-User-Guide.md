@@ -5,8 +5,6 @@ Alibaba Dragonwell, as a downstream version of OpenJDK, is optimized for online 
 Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the upstream OpenJDK project. Alibaba is committed to collaborate closely with the OpenJDK community. We intend to bring as many customized features as possible from Alibaba Dragonwell to the upstream.
 
 # Using Alibaba Dragonwell 11
-> Alibaba Dragonwell 11 JDK currently supports Linux/x86_64 platform only.
-
 ### Installation
 - You may download a pre-built Alibaba Dragonwell JDK from its GitHub page: https://github.com/alibaba/dragonwell11/releases
 > More [mirror sites](https://github.com/alibaba/dragonwell11/wiki/Mirrors-for-download-(%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F)) for download

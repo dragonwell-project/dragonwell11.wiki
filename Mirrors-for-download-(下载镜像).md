@@ -68,3 +68,12 @@ If you are suffering from a slow network, the following mirrors might help.
 |Alibaba_Dragonwell_11.0.5.1-preview+7_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/Alibaba_Dragonwell_11.0.5.1-preview%2B7_source.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/untagged-6642e4c4054c64838798/Alibaba_Dragonwell_11.0.5.1-preview+7_source.tar.gz) |
 
 > [SHA256 checksum](https://github.com/alibaba/dragonwell11/releases/tag/dragonwell_11.0.5.1-preview)
+
+# 11.0.13.9
+
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_jdk-11.0.13.9_aarch64_linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.13.9/Alibaba_Dragonwell_11.0.13.9_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell11/download/dragonwell-11.0.13.9_jdk-11.0.13-ga/Alibaba_Dragonwell_11.0.13.9_aarch64_linux.tar.gz) |
+| Alibaba_Dragonwell_jdk-11.0.13.9_x64_alpine-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.13.9/Alibaba_Dragonwell_11.0.13.9_x64_alpine-linux.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.13.9_jdk-11.0.13-ga/Alibaba_Dragonwell_11.0.13.9_x64_alpine-linux.tar.gz) |
+| Alibaba_Dragonwell_jdk-11.0.13.9_x64-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.13.9/Alibaba_Dragonwell_11.0.13.9_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.13.9_jdk-11.0.13-ga/Alibaba_Dragonwell_11.0.13.9_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_jdk-11.0.13.9_x86_windows.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.13.9/Alibaba_Dragonwell_11.0.13.9_x86_windows.zip) | [download](https://github.com/alibaba/dragonwell11/releases/download/dragonwell-11.0.13.9_jdk-11.0.13-ga/Alibaba_Dragonwell_11.0.13.9_x86_windows.zip) |

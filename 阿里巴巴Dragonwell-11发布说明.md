@@ -5,6 +5,16 @@ openjdk version "11.0.15.11" 2022-04-19
 OpenJDK Runtime Environment (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9, mixed mode)
  ```
+
+# Features
+### JFR
+- 修复 ObjectProfiling 在 sampleobjectallocations 禁用时，通过 JCMD 启动的非预期行为
+
+### GC
+- 纠正copied bytes的计算错误, 使gc触发更稳定
+- 修复了一个OWSTTaskTerminator导致的堆外内存泄漏问题
+- 正确处理processor id (id可能大于processor总数), 防止ZGC crash
+
 # Release Notes
 |                                                                      Summary                                                                      |                                                      Issue                                                       |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|

@@ -1,5 +1,5 @@
 
-# 11.0.15.11+9
+# 11.0.15.11
  ```
 openjdk version "11.0.15.11" 2022-04-19
 OpenJDK Runtime Environment (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9)
@@ -13,7 +13,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+
 |[GC] 8228609: G1 copy cost prediction uses used vs. actual copied bytes                                                                            |[Issue #226](https://github.com/alibaba/dragonwell11/issues/226)                                                  |
 |[GC] Memory leak because OWSTTaskTerminator destructor not called                                                                                  |[Issue #220](https://github.com/alibaba/dragonwell11/issues/220)                                                  |
 |[Misc] Fix unstable wisp tests                                                                                                                     |[Issue #192](https://github.com/alibaba/dragonwell11/issues/192)                                                  |
-|[GC] 8259765: ZGC: Handle incorrect processor id reported by the operating                                                                         |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/214](https://github.com/alibaba/dragonwell11/pull/214)|
+|[GC] 8259765: ZGC: Handle incorrect processor id reported by the operating                                                                         |[Issue #214](https://github.com/alibaba/dragonwell11/pull/214)|
 |[Misc] Remove unnecessary tests for Dragonwell11                                                                                                   |[Issue #212](https://github.com/alibaba/dragonwell11/issues/212)                                                  |
 |[Misc] Enable action for Dragonwell features                                                                                                       |[Issue #192](https://github.com/alibaba/dragonwell11/issues/192)                                                  |
 dragonwell_patches :  8

@@ -1,4 +1,26 @@
 
+# 11.0.15.11+9
+ ```
+openjdk version "11.0.15.11" 2022-04-19
+OpenJDK Runtime Environment (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9, mixed mode)
+ ```
+# Release Notes
+|                                                                      Summary                                                                      |                                                      Issue                                                       |
+|---------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+|[JFR] Unexpected behavior when enable Opto related allocation event by JCMD when -XX:FlightRecorderOptions=sampleobjectallocations=true is disabled|[Issue #237](https://github.com/alibaba/dragonwell11/issues/237)                                                  |
+|[Misc] Fix version number                                                                                                                          |[Issue #225](https://github.com/alibaba/dragonwell11/issues/225)                                                  |
+|[GC] 8228609: G1 copy cost prediction uses used vs. actual copied bytes                                                                            |[Issue #226](https://github.com/alibaba/dragonwell11/issues/226)                                                  |
+|[GC] Memory leak because OWSTTaskTerminator destructor not called                                                                                  |[Issue #220](https://github.com/alibaba/dragonwell11/issues/220)                                                  |
+|[Misc] Fix unstable wisp tests                                                                                                                     |[Issue #192](https://github.com/alibaba/dragonwell11/issues/192)                                                  |
+|[GC] 8259765: ZGC: Handle incorrect processor id reported by the operating                                                                         |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/214](https://github.com/alibaba/dragonwell11/pull/214)|
+|[Misc] Remove unnecessary tests for Dragonwell11                                                                                                   |[Issue #212](https://github.com/alibaba/dragonwell11/issues/212)                                                  |
+|[Misc] Enable action for Dragonwell features                                                                                                       |[Issue #192](https://github.com/alibaba/dragonwell11/issues/192)                                                  |
+dragonwell_patches :  8
+upstream_patches :  188
+malformed_patches :  0
+internal_patches :  0
+
 # 11.0.14.10
 ```
 openjdk 11.0.14.10 2022-01-18

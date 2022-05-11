@@ -1,4 +1,31 @@
 
+# 11.0.14.10
+```
+openjdk 11.0.14.10 2022-01-18
+OpenJDK Runtime Environment (Alibaba Dragonwell)-11.0.14.10+0-GA (build 11.0.14.10+0)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.14.10+0-GA (build 11.0.14.10+0, mixed mode)
+```
+
+# Release Notes
+|                                      Summary                                      |                                                      Issue                                                       |
+|-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+|[Misc] Update Dragonwell11 version to 11.0.14.10-GA                                |[Issue #206](https://github.com/alibaba/dragonwell11/issues/206)                                                  |
+|[Misc] Update Dragonwell11 version to 11.0.14.10                                   |[Issue #206](https://github.com/alibaba/dragonwell11/issues/206)                                                  |
+|[Wisp] Fix TestPassToken                                                           |[Issue #204](https://github.com/alibaba/dragonwell11/issues/204)                                                  |
+|[GC] 8233061: ZGC: Enforce memory ordering in segmented bit maps                   |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/194](https://github.com/alibaba/dragonwell11/pull/194)|
+|[GC] 8233073: Make BitMap accessors more memory ordering friendly                  |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/194](https://github.com/alibaba/dragonwell11/pull/194)|
+|[Misc] fix unstable wisp tests                                                     |[Issue #192](https://github.com/alibaba/dragonwell11/issues/192)                                                  |
+|[GC] 8248048: ZGC: AArch64: SIGILL in load barrier register spilling               |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/196](https://github.com/alibaba/dragonwell11/pull/196)|
+|[GC] Backport a part of 8257073 for the correctness of accessing a forwarded object|[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/195](https://github.com/alibaba/dragonwell11/pull/195)|
+|[GC] 8245233: ZGC: Load volatile oops using Atomic::load()                         |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/195](https://github.com/alibaba/dragonwell11/pull/195)|
+|[GC] 8254672: ZGC: ZParallelOopsDo/ZSerialWeakOopsDo should use atomic load/store  |[Issue #Issue: https://github.com/alibaba/dragonwell11/pull/195](https://github.com/alibaba/dragonwell11/pull/195)|
+|[Misc] Update publications in README.md                                            |[Issue #136](https://github.com/alibaba/dragonwell11/issues/136)                                                  |
+|[JFR] Fix object profiling stacktrace problem on aarch64 platform                  |[Issue #189](https://github.com/alibaba/dragonwell11/issues/189)                                                  |
+dragonwell_patches :  12
+upstream_patches :  381
+malformed_patches :  0
+internal_patches :  0
+
 # 11.0.13.9
  ```
 openjdk version "11.0.13.9" 2021-10-19

@@ -5,6 +5,16 @@ openjdk version "11.0.15.11" 2022-04-19
 OpenJDK Runtime Environment (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+9, mixed mode)
  ```
+
+# Features
+### JFR
+- Fixed unexpected behavior of ObjectProfiling started via JCMD when sampleobjectallocations is disabled
+
+### GC
+- Correct copied bytes calculation for more predicatable gc
+- Fixed a C-heap memory leak issue related to OWSTTaskTerminator
+- Correctly handle processor id that might be bigger than the number of processors, which caused ZGC to crash
+
 # Release Notes
 |                                                                      Summary                                                                      |                                                      Issue                                                       |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|

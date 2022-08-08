@@ -4,6 +4,11 @@ You may [raise a Dragonwell 11 bug](https://github.com/alibaba/dragonwell11/issu
 
 | Image:Tag | arch | OS | slim? |
 |---|---|---|---|
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-standard-11.0.16.12_jdk-11.0.16-ga_alpine_x86_64 | x86_64 | alpine | No |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-standard-11.0.16.12_jdk-11.0.16-ga_aarch64_slim | aarch64 | centos | Yes |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-standard-11.0.16.12_jdk-11.0.16-ga_x86_64_slim | x86_64 | centos | Yes |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-standard-11.0.16.12_jdk-11.0.16-ga_aarch64 | aarch64 | centos | No |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-standard-11.0.16.12_jdk-11.0.16-ga_x86_64 | x86_64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-11.0.15.11.9_jdk-11.0.15-ga_alpine_x86_64 | x86_64 | alpine | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-11.0.15.11.9_jdk-11.0.15-ga_aarch64_slim | aarch64 | centos | Yes |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell:dragonwell-11.0.15.11.9_jdk-11.0.15-ga_x86_64_slim | x86_64 | centos | Yes |

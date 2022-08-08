@@ -1,4 +1,24 @@
 
+# 11.0.16.12
+ ```
+openjdk version "11.0.16.12" 2022-07-19
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8, mixed mode)
+ ```
+# Release Notes
+|                                                                   Summary                                                                   |                             Issue                              |
+|---------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
+|[Misc] Update DRAGONWELL_VERSION to 11.0.16.12.8                                                                                             |[Issue #225](https://github.com/alibaba/dragonwell11/issues/225)|
+|[Misc] Decrease the probability of intermittent fail/timeout for wisp/wisp2 testcases; Disable TestSocket.java TestSleep.java by problem list|[Issue #255](https://github.com/alibaba/dragonwell11/issues/255)|
+|[Misc] fix testcase bug StepTest.java                                                                                                        |[Issue #252](https://github.com/alibaba/dragonwell11/issues/252)|
+|[Backport] 8244508: JFR: FlightRecorderOptions reset date format                                                                             |[Issue #243](https://github.com/alibaba/dragonwell11/issues/243)|
+|[GC] Restore option ZUnmapBadViews                                                                                                           |[Pull #240](https://github.com/alibaba/dragonwell11/pull/240)   |
+|[Wisp] Support thread state and ThreadMxbean                                                                                                 |[Issue #175](https://github.com/alibaba/dragonwell11/issues/175)|
+dragonwell_patches :  6
+upstream_patches :  272
+malformed_patches :  3
+internal_patches :  0
+
 # 11.0.15.11
  ```
 openjdk version "11.0.15.11" 2022-04-19

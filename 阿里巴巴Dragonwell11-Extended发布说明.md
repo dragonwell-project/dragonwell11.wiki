@@ -1,4 +1,24 @@
 
+# 11.0.16.12
+ ```
+openjdk version "11.0.16.12" 2022-07-19
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8, mixed mode)
+ ```
+# Release Notes
+|                                                                   Summary                                                                   |                             Issue                              |
+|---------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
+|[Misc] Update DRAGONWELL_VERSION to 11.0.16.12.8                                                                                             |[Issue #225](https://github.com/alibaba/dragonwell11/issues/225)|
+|[Misc] Decrease the probability of intermittent fail/timeout for wisp/wisp2 testcases; Disable TestSocket.java TestSleep.java by problem list|[Issue #255](https://github.com/alibaba/dragonwell11/issues/255)|
+|[Misc] fix testcase bug StepTest.java                                                                                                        |[Issue #252](https://github.com/alibaba/dragonwell11/issues/252)|
+|[Backport] 8244508: JFR: FlightRecorderOptions reset date format                                                                             |[Issue #243](https://github.com/alibaba/dragonwell11/issues/243)|
+|[GC] Restore option ZUnmapBadViews                                                                                                           |[Pull #240](https://github.com/alibaba/dragonwell11/pull/240)   |
+|[Wisp] Support thread state and ThreadMxbean                                                                                                 |[Issue #175](https://github.com/alibaba/dragonwell11/issues/175)|
+dragonwell_patches :  6
+upstream_patches :  272
+malformed_patches :  3
+internal_patches :  0
+
 # 11.0.15.11
  ```
 openjdk version "11.0.15.11" 2022-04-19
@@ -8,12 +28,12 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+
 
 # Features
 ### JFR
-- 修复 ObjectProfiling 在 sampleobjectallocations 禁用时，通过 JCMD 启动的非预期行为
+- Fixed unexpected behavior of ObjectProfiling started via JCMD when sampleobjectallocations is disabled
 
 ### GC
-- 纠正copied bytes的计算错误, 使gc触发更稳定
-- 修复了一个OWSTTaskTerminator导致的堆外内存泄漏问题
-- 正确处理processor id (id可能大于processor总数), 防止ZGC crash
+- Correct copied bytes calculation for more predicatable gc
+- Fixed a C-heap memory leak issue related to OWSTTaskTerminator
+- Correctly handle processor id that might be bigger than the number of processors, which caused ZGC to crash
 
 # Release Notes
 |                                                                      Summary                                                                      |                                                      Issue                                                       |
@@ -86,14 +106,14 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.13.9+0 (build 11.0.13.9+0, mi
 |[GC] 8240679: ZGC GarbageCollectorMXBean reports inaccurate post GC heap size for ZHeap pool |[Issue #133](https://github.com/alibaba/dragonwell11/issues/133)                                                                                  |
 |[Wisp] Port JKU coroutine support to JDK11                                                   |[Issue #130](https://github.com/alibaba/dragonwell11/issues/130)                                                                                  |
 
-# 11.0.12.8
+                            # 11.0.12.8
 ```
 openjdk version "11.0.12.8" 2021-07-20
 OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.12.8+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.12.8+0, mixed mode)
 ```
 ## GC
-- [Issue 133](https://github.com/alibaba/dragonwell11/issues/133): ZGC监控：GarbageCollectorMXBean分别报告ZGC周期和ZGC暂停
+- [Issue 133](https://github.com/alibaba/dragonwell11/issues/133): ZGC Monitoring: GarbageCollectorMXBean reports both ZGC cycles and ZGC pauses
 
 # 11.0.11.7
 
@@ -104,28 +124,26 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ```
 
 ## GC
-- [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC选项和ZGC的JFR事件成为生产就绪的特性 
-- [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): 修复ZGC类卸载的assertion错误
+- [Issue 125](https://github.com/alibaba/dragonwell11/pull/125): ZGC options and ZGC JFR events become production-ready features 
+- [Issue 128](https://github.com/alibaba/dragonwell11/pull/128): Fix an assertion failure in ZGC class unloading
 
-ZGC选项
-| Type       | Option                    | Description                                         |
-| ---------- | ------------------------- | --------------------------------------------------- |
-| *内存归还* | ZUncommit                 | 归还无用内存                                        |
-|            | ZUncommitDelay            | 归还一段时间未使用的内存（单位：秒）                |
-| *类卸载*   | ZUnloadClassesFrequency   | 每N个ZGC周期执行一次类卸载（设置为0则不执行类卸载） |
-| *GC触发时机* | ZAllocationSpikeTolerance | 分配毛刺容忍比率（数值越大，触发时机越早）          |
-|            | ZCollectionInterval       | 固定时间触发一次GC（单位：秒）                      |
-|            | ZProactive                | 主动触发GC                                          |
-|            | SoftMaxHeapSize           | 最大堆容量的软限制 (manageable选项)                 |
-|            | ZHighUsagePercent         | 超过高水位百分比则触发GC                            |
-| *其他*      | ZPath                     | 支持Java堆的临时文件的路径                          |
-|            | ZFragmentationLimit       | 最大允许的垃圾占比                                  |
-|            | ZMarkStackSpaceLimit      | 标记站对最大空间                                    |
-|            | ZRelocationReservePercent | 预留给转移对象的堆空间比例  (防止意外的OOM)         |
-|            | ZMediumObjectUpperBound   | ZGC中等页面内的对象大小上限                         |
-|            | ZStatisticsInterval       | ZGC统计信息输出间隔时间（需打开UnlockDiagnosticVMOptions）              |
-
-
+### ZGC Options
+| Type              | Option                    | Description                                                  |
+| ----------------- | ------------------------- | ------------------------------------------------------------ |
+| _Memory Uncommit_   | ZUncommit                 | Uncommit unused memory                                       |
+|                   | ZUncommitDelay            | Uncommit memory if it has been unused for the specified amount of time (in seconds) |
+| _Class Unloading_   | ZUnloadClassesFrequency   | Unload the classes every Nth ZGC cycle. (Set to zero to disable class unloading.) |
+| _GC Trigger Timing_ | ZAllocationSpikeTolerance | Allocation spike tolerance factor                            |
+|                   | ZCollectionInterval       | Force GC at a fixed time interval (in seconds)               |
+|                   | ZProactive                | Enable proactive GC cycles                                   |
+|                   | SoftMaxHeapSize           | Soft limit for maximum heap size (manageable option)         |
+|                   | ZHighUsagePercent         | Percentage of heap usage for ZGC high usage rule             |
+| _Other_             | ZPath                     | Filesystem path for Java heap backing storage                |
+|                   | ZFragmentationLimit       | Maximum allowed heap fragmentation                           |
+|                   | ZMarkStackSpaceLimit      | Maximum number of bytes allocated for mark stacks            |
+|                   | ZRelocationReservePercent | Percentage of total heap size reserved for relocation. (To prevent accidental OOM) |
+|                   | ZMediumObjectUpperBound   | Upper bound of the object size in ZGC medium page            |
+|                   | ZStatisticsInterval       | Time between statistics print outs (in seconds) (with -XX:+UnlockDiagnosticVMOptions)             |
 
 # 11.0.11.6
 
@@ -135,25 +153,25 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.11+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.11+0, mixed mode)
 ```
 
-## ZGC生产就绪
-- ZGC代码移植:
-  - C2读屏障重构;
-  - 类卸载 (`ClassUnloading`可用);
-  - 归还无用内存 (`ZUncommit` / `ZUncommitDelay` / `SoftMaxHeapSize`);
-  - 支持16TB大堆与8MB小堆;
-  - Pre-touch并行化; 
-  - 提高分配并发度;
-  - JFR事件;
-- 预留空间：避免并发转移引发的OOM (`ZRelocationReservePercent`);
-- 堆的高水位限制 (`ZHighUsagePercent`);
-- 中等对象上限 (`ZMediumObjectUpperBound`);
-- 类卸载频率 (`ZUnloadClassesFrequency`).
+## GC
+- Backporting production-ready features for ZGC:
+  - Redesign C2 load barrier;
+  - Class unloading (`ClassUnloading` is available);
+  - Uncommit unused memory (`ZUncommit` / `ZUncommitDelay` / `SoftMaxHeapSize`);
+  - Huge and tiny heaps (8MB~16TB);
+  - Parallel heap pre-touching; 
+  - Improved allocation concurrency;
+  - JFR events;
+- Reserve memory space to avoid OOM (`ZRelocationReservePercent`);
+- High usage limitation for heaps (`ZHighUsagePercent`);
+- Medium object size limitation (`ZMediumObjectUpperBound`);
+- Class unloading frequency (`ZUnloadClassesFrequency`).
 
-## JIT优化
-- C2: 消除在CallSite::init中连续发生的uncommon traps.
+## JIT Optimization
+- [issue 107](https://github.com/alibaba/dragonwell11/issues/107) Backport: Eliminate continuous uncommon traps in CallSite::init during execution.
 
-## 序列化优化
-- 优化Java ObjectStream序列化，通过`-Dcom.alibaba.enableFastSerialization=true`开启
+## Serialization
+- Optimize Java ObjectStream serialization performance. Enabled by `-Dcom.alibaba.enableFastSerialization=true`
 
 # 11.0.10.5
 ```
@@ -161,8 +179,8 @@ openjdk version "11.0.10" 2021-01-19
 OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.10+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.10+0, mixed mode)
 ```
-## Alpine Linux x86-64平台支持
-- [Issue 56](https://github.com/alibaba/dragonwell11/issues/56) Backport Portola项目，发布了支持Alpine Linux x86-64平台的Dragonwell11版本
+## Alpine Linux x86-64 Support
+- [Issue 56](https://github.com/alibaba/dragonwell11/issues/56) Backport Portola project. Publish Dragonwell11 JDK which supports Alpine Linux x86-64 platform.
 
 # 11.0.9.4
 ```
@@ -171,16 +189,16 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.9+0)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.9+0, mixed mode)
 ```
 ## Misc
-- [Issue 28](https://github.com/alibaba/dragonwell11/issues/28) 使用GCC9编译Dragonwell11以提升性能
-- [Issue 49](https://github.com/alibaba/dragonwell11/issues/49) 优化条件跳转指令生成
-## AARCH64支持
-- 发布了支持aarch64的Dragonwell11
-- 发布的aarch64版Dragonwell11使用gcc9.2.0编译，并添加了-march=armv8.2。**请在支持ARMv8.2指令集的机器上运行**
-## GC优化
-- Backport GC working stealing相关优化
-## Windows Experimental 版本发布
-- 不支持Drgonwell特有功能(Wisp,JWarmup,Elastic-heap,Multi-tenant), 未经过生产验证
+- [Issue 28](https://github.com/alibaba/dragonwell11/issues/28) Using GCC9 to compile Dragonwell11
+- [Issue 49](https://github.com/alibaba/dragonwell11/issues/49) Optimizing IdealGraph bit check
+## AARCH64 support
+- Released aarch64 Dragonwell11
+- The released Dragonwell11 binary was built by GCC9.2.0 with -march=armv8.2. **Please use it on an aarch64 server with arm v8.2 support**.
+## GC optimizations
+- Backport GC working stealing optimizaitons
 
+## Windows supooort
+- Released binary with Windows support. But this version is EXPERIMENTAL ONLY. Please do not use it in product environment. 
 
 # 11.0.7.2
 ```
@@ -189,8 +207,8 @@ OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.7.2+9)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.7.2+9, mixed mode)
 ```
 ## Misc
-- [Issue 18](https://github.com/alibaba/dragonwell11/issues/18) 修复了JFR object profiling特性造成的JTreg测试失败
-- [Issue 20](https://github.com/alibaba/dragonwell11/issues/20) 升级基础JDK版本到OpenJDK11u版本`jdk-11.0.7-ga`
+- [Issue 18](https://github.com/alibaba/dragonwell11/issues/18) Fixed JTreg testing failure caused by JFR object profiling feature
+- [Issue 20](https://github.com/alibaba/dragonwell11/issues/20) Upgrade base JDK version to tag `jdk-11.0.7-ga`
 
 # 11.0.5.1-preview
 ```
@@ -198,10 +216,10 @@ openjdk version "11.0.5.1-preview" 2019-12-29
 OpenJDK Runtime Environment (Alibaba Dragonwell) (build 11.0.5.1-preview+7)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell) (build 11.0.5.1-preview+7, mixed mode)
 ```
-## 特性
-### JFR 
-- 增加 Object Profiling 的支持，使用`-XX:FlightRecorderOptions=sampleobjectallocations=true`开启这个功能。在当前版本中，这个特性会对C2分配的新对象（实例或者数组）进行采样，在命中采样间隔时会发送相应的 JFR 事件（OptoInstanceObjectAllocation/OptoArrayObjectAllocation）对命中的新对象分配进行追踪。用户可以使用 JMC 分析对象创建的热点路径。更多的细节请参考用户指南。
 
-### Serviceability支持
-- jmap的dump子命令支持“mini”选项，可以在做heapdump时忽略掉原始类型数组的内容，详情请参考jmap工具的帮助信息。
-- 增加了参数ArrayAllocationWarningSize，默认值为512M。当分配的对象大小超过该值的时候，标准输出里会显示分配的堆栈。该参数可以通过jinfo动态修改
+## JFR
+- Added object allocation profiling support in JFR and you can use `-XX:FlightRecorderOptions=sampleobjectallocations=true` to enable this feature, which allows to sample object allocation(instance or array) in C2 compiler and two new sampling JFR events, OptoInstanceObjectAllocation and OptoArrayObjectAllocation are added to trace object allocation once the target sample is hit, which is configured by `objectallocationssamplinginterval` option. The user can use JMC to analyze the hot path of object allocation. Please reference the user guide for more details.
+
+## Serviceability
+- Added new option `-XX:ArrayAllocationWarningSize=<size>` to print the calling stack of an array allocation whose size beyond the `ArrayAllocationWarningSize`, the default value of this option is `512M`. It can be changed by `jinfo`.
+- Added new option `-mini` to sub-command dump of `jmap` tool to skip the content of primitive type arrays in heapdump. See `jmap -help` for more information.

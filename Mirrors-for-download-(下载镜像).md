@@ -1,4 +1,12 @@
 
+# 11.0.16.12-Standard-GA
+
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_Standard_jdk-11.0.16.12.8_aarch64_linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.16.12.8/Alibaba_Dragonwell_Standard_11.0.16.12.8_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell11/download/11.0.16.12.8-GA/Alibaba_Dragonwell_Standard_11.0.16.12.8_aarch64_linux.tar.gz) |
+| Alibaba_Dragonwell_Standard_jdk-11.0.16.12.8_x64_alpine-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.16.12.8/Alibaba_Dragonwell_Standard_11.0.16.12.8_x64_alpine-linux.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/11.0.16.12.8-GA/Alibaba_Dragonwell_Standard_11.0.16.12.8_x64_alpine-linux.tar.gz) |
+| Alibaba_Dragonwell_Standard_jdk-11.0.16.12.8_x64-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.16.12.8/Alibaba_Dragonwell_Standard_11.0.16.12.8_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell11/releases/download/11.0.16.12.8-GA/Alibaba_Dragonwell_Standard_11.0.16.12.8_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_Standard_jdk-11.0.16.12.8_x64_windows.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11.0.16.12.8/Alibaba_Dragonwell_Standard_11.0.16.12.8_x64_windows.zip) | [download](https://github.com/alibaba/dragonwell11/releases/download/11.0.16.12.8-GA/Alibaba_Dragonwell_Standard_11.0.16.12.8_x64_windows.zip) |
 # 11.0.15.11-GA
 
 | File name | China mainland | United States |

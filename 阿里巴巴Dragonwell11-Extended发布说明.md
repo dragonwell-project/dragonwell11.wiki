@@ -10,6 +10,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (
 
 - 支持在wisp下获取线程状态和使用 `ThreadMxbean` API
 
+# Backports
+- [8244508: JFR: FlightRecorderOptions reset date format](https://bugs.openjdk.org/browse/JDK-8244508)
 
 # Release Notes
 

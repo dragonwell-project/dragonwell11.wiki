@@ -5,9 +5,13 @@ openjdk version "11.0.16.12" 2022-07-19
 OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8, mixed mode)
  ```
+
+# Features
+
+- Enable thread state and ThreadMxbean for wisp threads
+
 # Release Notes
 
-- 支持在wisp下获取线程状态和使用 `ThreadMxbean` API
 
 |                                                                   Summary                                                                   |                             Issue                              |
 |---------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|

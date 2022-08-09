@@ -6,6 +6,10 @@ OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-G
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (build 11.0.16.12+8, mixed mode)
  ```
 # Release Notes
+
+- Enable thread state and ThreadMxbean for wisp threads
+
+
 |                                                                   Summary                                                                   |                             Issue                              |
 |---------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
 |[Misc] Update DRAGONWELL_VERSION to 11.0.16.12.8                                                                                             |[Issue #225](https://github.com/alibaba/dragonwell11/issues/225)|

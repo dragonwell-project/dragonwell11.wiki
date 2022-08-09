@@ -28,7 +28,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell)-11.0.15.11+9-GA (build 11.0.15.11+
 
 # Features
 ### JFR
-- Fixed unexpected behavior of ObjectProfiling started via JCMD when sampleobjectallocations is disabled
+- 修复在 sampleobjectallocations 禁用情况下，通过 JCMD 启动时 ObjectProfiling 功能的非预期行为
 
 ### GC
 - Correct copied bytes calculation for more predicatable gc

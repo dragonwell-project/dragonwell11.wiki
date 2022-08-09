@@ -10,6 +10,9 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (
 
 - Enable thread state and ThreadMxbean for wisp threads
 
+# Backports
+- [8244508: JFR: FlightRecorderOptions reset date format](https://bugs.openjdk.org/browse/JDK-8244508)
+
 # Release Notes
 
 

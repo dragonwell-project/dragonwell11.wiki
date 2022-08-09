@@ -8,7 +8,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.16.12+8-GA (
 
 # Features
 
-- Enable thread state and ThreadMxbean for wisp threads
+- 支持在wisp下获取线程状态和使用 `ThreadMxbean` API
 
 
 # Release Notes

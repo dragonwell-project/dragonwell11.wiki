@@ -11,7 +11,7 @@ Both Alibaba Dragonwell 11 editions pass the comprehensive Eclipse AQAvit qualit
 The standard edition installer package names provide platform and Java version information in the following formats:
 Alibaba_Dragonwell_Standard-jdk_\<Alibaba Dragonwell level>\_\<architecture>\_\<operating system>.\<extension>
 
-For example, the Alibaba Dragonwell Standard Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Standard_jdk-11.0.16.12.8_aarch64_linux.tar.gz
+For example, the Alibaba Dragonwell Standard Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 11.0.16.12.8, has the following package name: Alibaba_Dragonwell_Standard_jdk-11.0.16.12.8_aarch64_linux.tar.gz
 
 Run the java -version command to check whether you use the java executable from a standard edition. The following example shows the output from standard edition:
 ```
@@ -23,7 +23,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-11.0.16.12+8-GA (
 The extended edition installer package names provide platform and Java version information in the following formats:
 Alibaba_Dragonwell_Extended-jdk_\<Alibaba Dragonwell level>\_\<architecture>\_\<operating system>.\<extension>
 
-For example, the Alibaba Dragonwell Extended Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Extended_jdk-11.0.16.12.8_aarch64_linux.tar.gz
+For example, the Alibaba Dragonwell Extended Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 11.0.16.12.8, has the following package name: Alibaba_Dragonwell_Extended_jdk-11.0.16.12.8_aarch64_linux.tar.gz
 
 Run the java -version command to check whether you use the java executable from an extended edition. The following example shows the output from extended edition:
 ```

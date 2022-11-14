@@ -1,3 +1,18 @@
+# 11.0.17.13
+```
+openjdk version "11.0.17.13" 2022-10-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-11.0.17.13+8-GA (build 11.0.17.13+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-11.0.17.13+8-GA (build 11.0.17.13+8, mixed mode)
+```
+
+# 提交记录
+|                                summary                                |                               cr                               |
+|-----------------------------------------------------------------------|----------------------------------------------------------------|
+|[Misc] fix SpecTest.java intermittently timeout                        |[Issue#322]( https://github.com/alibaba/dragonwell11/issues/322)|
+|[Misc] Update version                                                  |[Issue#225]( https://github.com/alibaba/dragonwell11/issues/225)|
+|[Misc] disable wisp testcase UnsafeIntrinsicsTest.java#z by problemlist|[Issue#267]( https://github.com/alibaba/dragonwell11/issues/267)|
+
+
 
 # 11.0.16.12
  ```

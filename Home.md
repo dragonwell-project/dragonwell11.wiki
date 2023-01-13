@@ -7,7 +7,6 @@ Alibaba Dragonwell11 Documentation:
 - [Alibaba Dragonwell11 Extended Release Notes](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Extended-Edition-Release-Notes)
 - [Alibaba Dragonwell11 Standard Release Notes](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Standard-Edition-Release-Notes)
 - [Alibaba Dragonwell11 FAQ](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-FAQ)
-- [Alibaba-Dragonwell-Support](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-Support)
 
 阿里巴巴Dragonwell11文档:
 - [阿里巴巴Dragonwell11用户指南](https://github.com/alibaba/dragonwell11/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell11%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97)

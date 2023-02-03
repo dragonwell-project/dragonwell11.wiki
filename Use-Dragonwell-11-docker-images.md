@@ -1,14 +1,17 @@
 # Naming convention of Dragonwell images
-Below are Docker images published on Aliyun.You can obtained images after 11.0.16.12 by yourself according to the rules.
+Below are Docker images published on Aliyun and DockerHub. You can obtained images after 11.0.16.12 by yourself according to the rules.
 ```
 ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 ```
-- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell
+- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell or registry.hub.docker.com/alibabadragonwell/dragonwell
 - DRAGONWELL_VERSION: such as 11.0.16.12, you can also write the latest version number 11 which will point to the latest version.
 - EDITION: standard/extended
 - OPT: ga\d+
 - OS: anolis/centos/ubuntu/alpine
 - slim: the image whose tag has -slim postfix is specially trimmed for smaller image size, and its functionality may be incomplete for your application
+
+# List of Dragonwell images
+https://hub.docker.com/r/alibabadragonwell/dragonwell/tags
 
 # Current supported platforms
 | Dragonwell | OS | Architecture | Edition |
@@ -19,7 +22,7 @@ ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 | 11 |alpine | amd64,arm64 | extended/standard |
 
 # List of Dragonwell 11 images before 11.0.16.12
-Below are Docker images published on Aliyun.
+Below are Docker images published on Aliyun and DockerHub.
 You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell11/issues) to ask for an image of your OS/arch.\
 The images listed below are images before 11.0.16.12, which will be obtained by yourself in the future according to the rules.
 

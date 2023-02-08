@@ -1,3 +1,17 @@
+# 11.0.18.14
+```
+openjdk version "11.0.18.14" 2023-01-17
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-11.0.18.14+9-GA (build 11.0.18.14+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-11.0.18.14+9-GA (build 11.0.18.14+9, mixed mode)
+```
+
+# 提交记录
+|                                                        summary                                                        |                               cr                               |
+|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
+|[Misc] Update version                                                                                                  |[Issue#225]( https://github.com/alibaba/dragonwell11/issues/225)|
+|[Misc] fix UnsafeIntrinsicsTest.java run OOM on same machine and revert commit 9e37ea4aa6ebd5eb7510d08c957b6c8d577bb890|[Issue#267]( https://github.com/alibaba/dragonwell11/issues/267)|
+|[Misc] fix TestPolicy.java and BuildEEBasicConstraints.java fail because of certificates expired                       |[Issue#327]( https://github.com/alibaba/dragonwell11/issues/327)|
+
 # 11.0.17.13
 ```
 openjdk version "11.0.17.13" 2022-10-18

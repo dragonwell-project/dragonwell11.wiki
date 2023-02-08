@@ -1,3 +1,39 @@
+# 11.0.18.14
+```
+openjdk version "11.0.18.14" 2023-01-17
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.18.14+9-GA (build 11.0.18.14+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.18.14+9-GA (build 11.0.18.14+9, mixed mode)
+```
+# features
+## Runtime:
+1. Wisp: Fix NullPointerException thrown from WispThreadCompositeData.getCompositeData().
+2. Wisp: Supports different coroutines waiting on the same socket's read and write events.
+3. Add Alibaba Dragonwell vendor specific JDK_TOOLS_OPTIONS: DRAGONWELL_JAVA_TOOL_OPTIONS and DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY. If set "DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY" to true, the "DRAGONWELL_JAVA_TOOL_OPTIONS" has no effect on JDK tools like jps,jmap,jstat.
+## RISC-V:
+1. Release Dragonwell11 RISC-V version.
+
+# Commit logs
+|                                            summary                                             |                                cr                                |
+|------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
+|[Misc] Update version                                                                           |[Issue#225]( https://github.com/alibaba/dragonwell11/issues/225)  |
+|[Wisp] Separate IO poller                                                                       |[Issue#311]( https://github.com/alibaba/dragonwell8/issues/311)   |
+|[Misc] Add vendor specific java tool options: DRAGONWELL_JAVA_TOOL_OPTIONS                      |[Issue#406]( https://github.com/alibaba/dragonwell8/issues/406)   |
+|[Misc] add arm64 build and test in workflow                                                     |[Issue#341]( https://github.com/alibaba/dragonwell11/issues/341)  |
+|[Wisp] WispThreadCompositeData.getCompositeData() should use legal Thread State String          |[Issue#345]( https://github.com/alibaba/dragonwell11/issues/345)  |
+|[Misc] Fix ported TestLibmIntrinsics.java                                                       |[Issue#209]( https://github.com/alibaba/dragonwell11/issues/209)  |
+|[Wisp] WispThreadCompositeData.getCompositeData() should handle null WispTask                   |[Issue#345]( https://github.com/alibaba/dragonwell11/issues/345)  |
+|[Misc] fix github action and add arm64 build in workflow                                        |[Issue#341]( https://github.com/alibaba/dragonwell11/issues/341)  |
+|[RISCV] Backport RVV and support RVV-0.7.1                                                      |[Issue#295]( https://github.com/alibaba/dragonwell11/issues/295)  |
+|[RISCV] support paired memory instruction in CSky (#217)                                        |[Issue#217 ]( https://github.com/alibaba/dragonwell11/issues/217 )|
+|[Backport] Backport RISC-V backend code from the openjdk/riscv-port repo's initial load         |[Issue#209]( https://github.com/alibaba/dragonwell11/issues/209)  |
+|[Misc] fix TestPolicy.java and BuildEEBasicConstraints.java fail because of certificates expired|[Issue#327]( https://github.com/alibaba/dragonwell11/issues/327)  |
+|[Misc] fix SpecTest.java intermittently timeout                                                 |[Issue#322]( https://github.com/alibaba/dragonwell11/issues/322)  |
+|[Misc] fix testcase bug Test7029048.java                                                        |[Issue#261]( https://github.com/alibaba/dragonwell11/issues/261)  |
+
+
+
+
+
 # 11.0.17.13
 ```
 openjdk version "11.0.17.13" 2022-10-18

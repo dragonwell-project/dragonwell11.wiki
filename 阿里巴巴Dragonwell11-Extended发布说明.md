@@ -8,7 +8,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.18.14+9-GA (
 # 特性
 ## Runtime:
 1. Wisp: 修复 WispThreadCompositeData.getCompositeData() 抛 NPE 的问题。
-2. Wisp: 支持不同协程阻塞在同一个socket的读和写事件上。
+2. Wisp: 支持不同协程阻塞在同一个socket的读和写事件上，`-Dcom.alibaba.wisp.separateIOPoller=true`开启。
 3. 增加了功能类似JAVA_TOOL_OPTIONS环境变量：DRAGONWELL_JAVA_TOOL_OPTIONS和DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY，但是特定于Alibaba Dragonwell. DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY如果设置为true的话,意味着DRAGONWELL_JAVA_TOOL_OPTIONS对于jdk自带的工具如jps,jmap,jstat等不起作用，但是其它java应用生效
 ## RISC-V:
 1. 发布 Dragonwell11 的 RISC-V 版本。

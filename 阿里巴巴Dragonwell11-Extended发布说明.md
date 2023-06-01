@@ -1,3 +1,226 @@
+# 11.0.19.15
+```
+openjdk version "11.0.19.15" 2023-04-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.19.15+7-GA (build 11.0.19.15+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.19.15+7-GA (build 11.0.19.15+7, mixed mode)
+```
+# Feature
+## VectorAPI Backport
+1. 提供了1st incubator VectorAPI。JDK用户可以通过VectorAPI来使用向量化运算来提升性能。
+这些API在运行时能够可靠地编译为当前支持的CPU架构上的最佳向量化指令，从而获得优于同等标量计算的性能。
+2. 支持平台：x86
+3. 修复了1st incubator相关的一系列bugs
+4. 相关的代码提交：
+- JDK-8265317: [vector] assert(payload->is_object()) failed: expected 'object' value for scalar-replaced boxed vector but got: NULL
+- JDK-8263125: During deoptimization vectors should reassign scalarized payload after all objects are reallocated.
+- JDK-8262096: Vector API fails to work due to VectorShape initialization exception
+- JDK-8257625: C2: Harden input checks in vector intrinsics
+- JDK-8265956: JVM crashes when matching LShiftVB Node
+- JDK-8255915: jdk/incubator/vector/AddTest.java timed out
+- JDK-8263972: C2: LoadVector/StoreVector type mismatch in MemNode::can_see_stored_value()
+- JDK-8259775: [Vector API] Incorrect code-gen for VectorReinterpret operation
+- JDK-8258272: LoadVectorMaskedNode can't be replaced by zero con
+- JDK-8259213: Vector conversion with part > 0 is not getting intrinsic implementation
+- JDK-8257537: [vector] Cleanup redundant bitwise cases on floating point vectors
+- JDK-8257165: C2: Improve box elimination for vector masks and shuffles
+- JDK-8259353: VectorReinterpretNode is incorrectly optimized out
+- JDK-8258989: JVM is failed to inline in jdk.internal.vm.vector.VectorSupport::convert
+- JDK-8257806: Optimize x86 allTrue and anyTrue vector mask operations of Vector API
+- JDK-8255959: Timeouts in VectorConversion tests
+- JDK-8257057: C2: Improve safepoint processing during vector scalarization pass
+- JDK-8256585: Remove in-place conversion vector operators from Vector API
+- JDK-8256995: [vector] Improve broadcast operations
+- JDK-8256073: Improve vector rematerialization support
+- JDK-8255367: C2: Deoptimization during vector box construction is broken
+- JDK-8256058: Improve vector register handling in RegisterMap::pd_location() on x86
+- JDK-8256581: Refactor vector conversion tests
+- JDK-8255448: Fastdebug JVM crashes with Vector API when PrintAssembly is turned on
+- JDK-8256054: C2: Floating-point min/max operations on vectors intermittently produce wrong results for NaN values
+- JDK-8255565 [Vector API] Add missing format strings for extract instructs in x86.ad
+- JDK-8255438 [Vector API] More instructs in x86.ad should use legacy mode for code-gen
+- JDK-8255349: Vector API issues on Big Endian
+- JDK-8255378 [Vector API] Remove redundant vector length check after JDK-8254814 and JDK-8255210
+- JDK-8255210 [Vector API] jdk/incubator/vector/Int256VectorTests.java crashes on AVX512 machines
+- JDK-8255174: Vector API unit tests for missed public api code coverage
+- JDK-8255022: Documentation missing for Vector API zero methods
+- JDK-8255020: Minor updates to docs jdk.incubator.vector
+- JDK-8244186: assertion failure test/jdk/javax/net/ssl/DTLS/RespondToRetransmit.java
+- JDK-8242491: C2: assert(v2->bottom_type() == vt) failed: mismatch when creating MacroLogicV
+- JDK-8250745: assert(eval_map.contains(n)) failed: absent
+- JDK-8223347: Integration of Vector API (Incubator)
+- JDK-8239009: C2: Don't use PSHUF to load scalars from memory on x86
+- JDK-8242492: C2: Remove Matcher::vector_shift_count_ideal_reg()
+- JDK-8241434: x86: Fix Assembler::emit_operand asserts for XMM registers
+- JDK-8242070: AArch64: Fix a typo introduced by JDK-8238690
+- JDK-8238690: C2: Handle vector shifts by constant and non-constant scalar uniformly
+- JDK-8242073: x86_32 build failure after JDK-8241040
+- JDK-8241040: Support for AVX-512 Ternary Logic Instruction.
+- JDK-8239008: C2: Simplify Replicate support for sub-word types on x86
+- JDK-8238680: C2: Remove redundant AD instructions for Replicate nodes
+- Subset of 8223320 for VectorAPI: 8223347
+- JDK-8241042: x86_64: Improve Assembler generation.
+- JDK-8234891: AArch64: Fix build failure after JDK-8234387
+- JDK-8240248: Extend superword reduction optimizations for x86
+- JDK-8236443: Issues with specializing vector register type for phi operand with generic operands
+- JDK-8236364: TEMP vector registers could be incorrectly assigned upper bank xmm registers after Generic Operands (JDK-8234391)
+- JDK-8235756: C2: Merge AD instructions for DivV, SqrtV, and FmaV nodes
+- JDK-8235825: C2: Merge AD instructions for Replicate nodes
+- JDK-8235688: C2: Merge AD instructions for AddV, SubV, and MulV nodes
+- JDK-8235719: C2: Merge AD instructions for ShiftV, AbsV, and NegV nodes
+- JDK-8235824: C2: Merge AD instructions for AddReductionV and MulReductionV nodes
+- JDK-8235405: C2: Merge AD instructions for different vector operations
+- JDK-8234391: C2: Generic vector operands
+- JDK-8234392 C2: Extend Matcher::match_rule_supported_vector() with element type information
+- JDK-8234394: C2: Dynamic register class support in ADLC
+- JDK-8234387: C2: Better support of operands with multiple match rules in AD files
+## CDS Backport
+1. JDK-8286277: 修复在使用CDS的情况下，对class进行Verify的bug。此bug会导致okhttp的包如果在CDS中使用时会出现类校验失败的问题
+2. 提供了 EagerAppCDS 和 QuickStart 特性，用户可以执行两次 `-Xquickstart:verbose` 进行开启：第一次用于 trace 内部数据、dump 共享文件，第二次用于 replay 加速应用启动。
+## Async Log Backport
+1. JDK-8255756: 修改并简化关闭日志操作，disable_outputs在后续测试中会出现crash，所以需要移植。
+2. JDK-8256178: 给LogFileStreamOutput::write()中用到的锁添加RAII机制，和上游保持一致。
+3. JDK-8256008: 磁盘写失败时增加报错。
+4. JDK-8266536: 增加一个重载函数os::iso8601_time()，可以输出特定时间，为异步日志提供便利。
+5. JDK-8266503: 修改Decorations类使其可以安全地被复制，并减小其大小，在后续patch JDK-8267952中会用到。
+6. JDK-8229517: 初步支持异步日志功能。
+7. JDK-8267926: 修复debug模式下LogDecorations和LogOutput::_decorators不一致的问题。
+8. JDK-8268165: 修复rotate()失败导致的crash问题，增加对_stream是否为空的检测。
+9. JDK-8268852: 由于AsyncLogWriter是一种特殊的gc线程，所以不应该覆盖is_Named_thread()。
+10. JDK-8268638: 修复JVM退出时信号量损坏问题。
+11. JDK-8269064: 修复丢失信息时导致的内存泄漏问题。
+12. JDK-8267952: 增加对动态改变tag和decorator的支持。
+13. JDK-8269865: 处理信号量溢出问题。
+14. JDK-8273610: 修复LogTestFixture::restore_config()中对options的修改。
+15. JDK-8267517: 为stdout和stderr增加async log功能。
+16. JDK-8288904: 修复内存顺序问题，防止对LogOutputList节点的修改在检查reader前面。
+17. JDK-8305819: 修复LogOutputList并发读写时乱序导致的错误，在读写两侧增加内存屏障。
+## Quickstart
+1. 增加了自动触发dump的功能，此功能是为了配合k8s中环境中使用快速启动，不建议直接使用此功能。
+2. 为AArch64平台增加CDS支持
+## GC Backport
+1. JDK-8297247: 加入G1的Remark和Cleanup阶段的GarbageCollectorMXBean
+
+## 其他
+- 增加海光平台支持
+
+# 提交记录
+|                                                                    summary                                                                     |                                    cr                                     |
+|------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                                                                           |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Backport] 8305819: LogConfigurationTest intermittently fails on AArch64                                                                        |[Issue#529]( https://github.com/dragonwell-project/dragonwell11/issues/529)|
+|[Backport] 8288904: Incorrect memory ordering in UL                                                                                             |[Issue#529]( https://github.com/dragonwell-project/dragonwell11/issues/529)|
+|[EagerAppCDS] Add CDS Support for AArch64                                                                                                       |[Issue#547]( https://github.com/dragonwell-project/dragonwell11/issues/547)|
+|[Backport] 8297247: Add GarbageCollectorMXBean for Remark and Cleanup                                                                           |[Issue#538]( https://github.com/dragonwell-project/dragonwell11/issues/538)|
+|[Backport] 8262096: Vector API fails to work due to VectorShape initialization exception                                                        |[Issue#543]( https://github.com/alibaba/dragonwell11/issues/543)           |
+|[Misc] Add riscv build in workflow                                                                                                              |[Issue#540]( https://github.com/dragonwell-project/dragonwell11/issues/540)|
+|[Misc] RISC-V backend build broken after merging VectorAPI                                                                                      |[Issue#510]( https://github.com/dragonwell-project/issues/510)             |
+|[Backport] JDK-8286277: CDS VerifyError when calling clone() on object array                                                                    |[Issue#536]( https://github.com/dragonwell-project/dragonwell11/issues/536)|
+|[Backport] 8265317: [vector] assert(payload->is_object()) failed: expected 'object' value for scalar-replaced boxed vector but got: NULL        |[Issue#507]( https://github.com/alibaba/dragonwell11/issues/507)           |
+|[Backport] 8263125: During deoptimization vectors should reassign scalarized payload after all objects are reallocated.                         |[Issue#465]( https://github.com/alibaba/dragonwell11/issues/465)           |
+|[Backport] 8257625: C2: Harden input checks in vector intrinsics                                                                                |[Issue#453]( https://github.com/alibaba/dragonwell11/issues/453)           |
+|[Backport] 8265956: JVM crashes when matching LShiftVB Node                                                                                     |[Issue#464]( https://github.com/alibaba/dragonwell11/issues/464)           |
+|[Backport] 8255915: jdk/incubator/vector/AddTest.java timed out                                                                                 |[Issue#467]( https://github.com/alibaba/dragonwell11/issues/467)           |
+|[Backport] 8263972: C2: LoadVector/StoreVector type mismatch in MemNode::can_see_stored_value()                                                 |[Issue#466]( https://github.com/alibaba/dragonwell11/issues/466)           |
+|[Backport] 8259775: [Vector API] Incorrect code-gen for VectorReinterpret operation                                                             |[Issue#462]( https://github.com/alibaba/dragonwell11/issues/462)           |
+|[Backport] 8258272: LoadVectorMaskedNode can't be replaced by zero con                                                                          |[Issue#461]( https://github.com/alibaba/dragonwell11/issues/461)           |
+|[Backport] 8259213: Vector conversion with part > 0 is not getting intrinsic implementation                                                     |[Issue#458]( https://github.com/alibaba/dragonwell11/issues/458)           |
+|[Backport] 8257537: [vector] Cleanup redundant bitwise cases on floating point vectors                                                          |[Issue#452]( https://github.com/alibaba/dragonwell11/issues/452)           |
+|[Backport] 8257165: C2: Improve box elimination for vector masks and shuffles                                                                   |[Issue#450]( https://github.com/alibaba/dragonwell11/issues/450)           |
+|[Backport] 8259353: VectorReinterpretNode is incorrectly optimized out                                                                          |[Issue#460]( https://github.com/alibaba/dragonwell11/issues/460)           |
+|[Backport] 8258989: JVM is failed to inline in jdk.internal.vm.vector.VectorSupport::convert                                                    |[Issue#459]( https://github.com/alibaba/dragonwell11/issues/459)           |
+|[Backport] 8257806: Optimize x86 allTrue and anyTrue vector mask operations of Vector API                                                       |[Issue#455]( https://github.com/alibaba/dragonwell11/issues/455)           |
+|[Backport] 8255959: Timeouts in VectorConversion tests                                                                                          |[Issue#454]( https://github.com/alibaba/dragonwell11/issues/454)           |
+|[Backport] 8257057: C2: Improve safepoint processing during vector scalarization pass                                                           |[Issue#449]( https://github.com/alibaba/dragonwell11/issues/449)           |
+|[Backport] 8256585: Remove in-place conversion vector operators from Vector API                                                                 |[Issue#448]( https://github.com/alibaba/dragonwell11/issues/448)           |
+|[Backport] 8256995: [vector] Improve broadcast operations                                                                                       |[Issue#451]( https://github.com/alibaba/dragonwell11/issues/451)           |
+|[Backport] 8256073: Improve vector rematerialization support                                                                                    |[Issue#447]( https://github.com/alibaba/dragonwell11/issues/447)           |
+|[Backport] 8255367: C2: Deoptimization during vector box construction is broken                                                                 |[Issue#446]( https://github.com/alibaba/dragonwell11/issues/446)           |
+|[Backport] 8256058: Improve vector register handling in RegisterMap::pd_location() on x86                                                       |[Issue#444]( https://github.com/alibaba/dragonwell11/issues/444)           |
+|[Backport] 8256581: Refactor vector conversion tests                                                                                            |[Issue#443]( https://github.com/alibaba/dragonwell11/issues/443)           |
+|[Backport] 8255448: Fastdebug JVM crashes with Vector API when PrintAssembly is turned on                                                       |[Issue#442]( https://github.com/alibaba/dragonwell11/issues/442)           |
+|[Backport] 8256054: C2: Floating-point min/max operations on vectors intermittently produce wrong results for NaN values                        |[Issue#439]( https://github.com/alibaba/dragonwell11/issues/439)           |
+|[Backport] 8255565 [Vector API] Add missing format strings for extract instructs in x86.ad                                                      |[Issue#438]( https://github.com/alibaba/dragonwell11/issues/438)           |
+|[Backport] 8255438 [Vector API] More instructs in x86.ad should use legacy mode for code-gen                                                    |[Issue#437]( https://github.com/alibaba/dragonwell11/issues/437)           |
+|[Backport] 8255349: Vector API issues on Big Endian                                                                                             |[Issue#435]( https://github.com/alibaba/dragonwell11/issues/435)           |
+|[Backport] 8255378 [Vector API] Remove redundant vector length check after JDK-8254814 and JDK-8255210                                          |[Issue#436]( https://github.com/alibaba/dragonwell11/issues/436)           |
+|[Backport] 8255210 [Vector API] jdk/incubator/vector/Int256VectorTests.java crashes on AVX512 machines                                          |[Issue#434]( https://github.com/alibaba/dragonwell11/issues/434)           |
+|[Backport] 8255174: Vector API unit tests for missed public api code coverage                                                                   |[Issue#433]( https://github.com/alibaba/dragonwell11/issues/433)           |
+|[Backport] 8255022: Documentation missing for Vector API zero methods                                                                           |[Issue#432]( https://github.com/alibaba/dragonwell11/issues/432)           |
+|[Backport] 8255020: Minor updates to docs jdk.incubator.vector                                                                                  |[Issue#431]( https://github.com/alibaba/dragonwell11/issues/431)           |
+|[Backport] 8244186: assertion failure test/jdk/javax/net/ssl/DTLS/RespondToRetransmit.java                                                      |[Issue#414]( https://github.com/alibaba/dragonwell11/issues/414)           |
+|[Backport] 8242491: C2: assert(v2->bottom_type() == vt) failed: mismatch when creating MacroLogicV                                              |[Issue#413]( https://github.com/alibaba/dragonwell11/issues/413)           |
+|[Backport] 8250745: assert(eval_map.contains(n)) failed: absent                                                                                 |[Issue#412]( https://github.com/alibaba/dragonwell11/issues/412)           |
+|[Backport] 8223347: Integration of Vector API (Incubator)                                                                                       |[Issue#294]( https://github.com/alibaba/dragonwell11/issues/294)           |
+|[Backport] 8239009: C2: Don't use PSHUF to load scalars from memory on x86                                                                      |[Issue#381]( https://github.com/alibaba/dragonwell11/issues/381)           |
+|[Backport] 8242492: C2: Remove Matcher::vector_shift_count_ideal_reg()                                                                          |[Issue#352]( https://github.com/alibaba/dragonwell11/issues/352)           |
+|[Backport] 8241434: x86: Fix Assembler::emit_operand asserts for XMM registers                                                                  |[Issue#374]( https://github.com/alibaba/dragonwell11/issues/374)           |
+|[Backport] 8242070: AArch64: Fix a typo introduced by JDK-8238690                                                                               |[Issue#376]( https://github.com/alibaba/dragonwell11/issues/376)           |
+|[Backport] 8238690: C2: Handle vector shifts by constant and non-constant scalar uniformly                                                      |[Issue#373]( https://github.com/alibaba/dragonwell11/issues/373)           |
+|[Backport] 8242073: x86_32 build failure after JDK-8241040                                                                                      |[Issue#369]( https://github.com/alibaba/dragonwell11/issues/369)           |
+|[Backport] 8241040: Support for AVX-512 Ternary Logic Instruction.                                                                              |[Issue#367]( https://github.com/alibaba/dragonwell11/issues/367)           |
+|[Backport] 8239008: C2: Simplify Replicate support for sub-word types on x86                                                                    |[Issue#365]( https://github.com/alibaba/dragonwell11/issues/365)           |
+|[Backport] 8238680: C2: Remove redundant AD instructions for Replicate nodes                                                                    |[Issue#363]( https://github.com/alibaba/dragonwell11/issues/363)           |
+|[Backport] Subset of 8223320 for VectorAPI: 8223347                                                                                             |[Issue#361]( https://github.com/alibaba/dragonwell11/issues/361)           |
+|[Backport] 8241042: x86_64: Improve Assembler generation.                                                                                       |[Issue#350]( https://github.com/alibaba/dragonwell11/issues/350)           |
+|[Backport] 8234891: AArch64: Fix build failure after JDK-8234387                                                                                |[Issue#348]( https://github.com/alibaba/dragonwell11/issues/348)           |
+|[Backport] VectorAPI: 8240248: Extend superword reduction optimizations for x86                                                                 |[Issue#304]( https://github.com/alibaba/dragonwell11/issues/304)           |
+|[Backport] VectorAPI: 8236443: Issues with specializing vector register type for phi operand with generic operands                              |[Issue#302]( https://github.com/alibaba/dragonwell11/issues/302)           |
+|[Backport] VectorAPI: 8236364: TEMP vector registers could be incorrectly assigned upper bank xmm registers after Generic Operands (JDK-8234391)|[Issue#300]( https://github.com/alibaba/dragonwell11/issues/300)           |
+|[Backport] 8235756: C2: Merge AD instructions for DivV, SqrtV, and FmaV nodes                                                                   |[Issue#292]( https://github.com/alibaba/dragonwell11/issues/292)           |
+|[Backport] 8235825: C2: Merge AD instructions for Replicate nodes                                                                               |[Issue#286]( https://github.com/alibaba/dragonwell11/issues/286)           |
+|[Backport] 8235688: C2: Merge AD instructions for AddV, SubV, and MulV nodes                                                                    |[Issue#290]( https://github.com/alibaba/dragonwell11/issues/290)           |
+|[Backport] 8235719: C2: Merge AD instructions for ShiftV, AbsV, and NegV nodes                                                                  |[Issue#287]( https://github.com/alibaba/dragonwell11/issues/287)           |
+|[Backport] 8235824: C2: Merge AD instructions for AddReductionV and MulReductionV nodes                                                         |[Issue#284]( https://github.com/alibaba/dragonwell11/issues/284)           |
+|[Backport] 8235405: C2: Merge AD instructions for different vector operations                                                                   |[Issue#282]( https://github.com/alibaba/dragonwell11/issues/282)           |
+|[Backport] 8234391: C2: Generic vector operands                                                                                                 |[Issue#277]( https://github.com/alibaba/dragonwell11/issues/277)           |
+|[Backport] 8234392 C2: Extend Matcher::match_rule_supported_vector() with element type information                                              |[Issue#278]( https://github.com/alibaba/dragonwell11/issues/278)           |
+|[Backport] 8234394: C2: Dynamic register class support in ADLC                                                                                  |[Issue#269]( https://github.com/alibaba/dragonwell11/issues/269)           |
+|[Backport] 8234387: C2: Better support of operands with multiple match rules in AD files                                                        |[Issue#268]( https://github.com/alibaba/dragonwell11/issues/268)           |
+|[QuickStart] Add startupProbe support and disable Quickstart by environment variable                                                            |[Issue#521]( https://github.com/dragonwell-project/dragonwell11/issues/521)|
+|[Misc] Update serverless-adapter.jar in Git Action                                                                                              |[Issue#345]( https://github.com/dragonwell-project/dragonwell11/issues/345)|
+|[Backport] 8222090: Add Hygon Dhyana processor support                                                                                          |[Issue#516]( https://github.com/dragonwell-project/dragonwell11/issues/516)|
+|[Backport] 8267517: async logging for stdout and stderr                                                                                         |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8273610: LogTestFixture::restore_config() should not restore options                                                                 |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8269865: Async UL needs to handle ERANGE on exceeding SEM_VALUE_MAX                                                                  |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8267952: async logging supports to dynamically change tags and decorators                                                            |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8269064: Dropped messages of AsyncLogWriter cause                                                                                    |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8268638: semaphores of AsyncLogWriter may be broken when JVM is exiting                                                              |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8268852: AsyncLogWriter should not overide                                                                                           |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8268165: AsyncLogging will crash if rotate() fails                                                                                   |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8267926: AsyncLogGtest.java fails on assert with:                                                                                    |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8229517: Support for optional asynchronous/buffered                                                                                  |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8266503: [UL] Make Decorations safely copy-able and                                                                                  |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8266536: Provide a variant of os::iso8601_time which                                                                                 |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8256008: UL does not report anything if disk writing                                                                                 |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8256178: Add RAII object for file lock                                                                                               |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Backport] 8255756: Disabling logging does unnecessary work                                                                                     |[Issue#514]( https://github.com/dragonwell-project/dragonwell11/issues/514)|
+|[Misc] Update dragonwell links to new org                                                                                                       |[Issue#510]( https://github.com/dragonwell-project/dragonwell11/issues/510)|
+|[QuickStart] Add Quickstart tests                                                                                                               |[Issue#345]( https://github.com/dragonwell-project/dragonwell11/issues/345)|
+|[EagerAppCDS] Add EagerAppCDS tests                                                                                                             |[Issue#345]( https://github.com/dragonwell-project/dragonwell11/issues/345)|
+|[Misc] Enable serverless-adapter build in aciton workflow                                                                                       |[Issue#497]( https://github.com/dragonwell-project/dragonwell11/issues/497)|
+|[QuickStart] QuickStart implementation                                                                                                          |[Issue#345]( https://github.com/dragonwell-project/dragonwell11/issues/345)|
+|[EagerAppCDS] EagerAppCDS implementation                                                                                                        |[Issue#345]( https://github.com/dragonwell-project/dragonwell11/issues/345)|
+|[Backport] 8218029: [TESTBUG] Use -Djava.class.path= to specify empty -cp in CDS tests                                                          |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+|[Misc] Fix CDS test failures                                                                                                                    |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+|[Backport] 8221351: Crash in KlassFactory::check_shared_class_file_load_hook                                                                    |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+|[Misc] Introduce a ClassLoader instance signature mechanism                                                                                     |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+|[Backport] Port missing tests from upstream for the JDK11 port: 8218751: Do not store original classfiles inside the CDS archive                |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+|[Wisp] Fix test/jdk/java/dyn tests                                                                                                              |[Issue#405]( https://github.com/dragonwell-project/dragonwell11/issues/405)|
+|[Backport] JDK-8213587: Speed up CDS dump time by using resizable hashtables                                                                    |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+|[Backport] 8232069: Enable CDS even when UseCompressedClassPointers and/or UseCompressedOops are false                                          |[Issue#402]( https://github.com/dragonwell-project/dragonwell11/issues/402)|
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 11.0.18.14
 ```
 openjdk version "11.0.18.14" 2023-01-17

@@ -76,6 +76,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.19.15+7-GA (
 ## CDS Backport
 1. JDK-8286277: 修复在使用CDS的情况下，对class进行Verify的bug。此bug会导致okhttp的包如果在CDS中使用时会出现类校验失败的问题
 2. 提供了 EagerAppCDS 和 QuickStart 特性，用户可以执行两次 `-Xquickstart:verbose` 进行开启：第一次用于 trace 内部数据、dump 共享文件，第二次用于 replay 加速应用启动。
+- 1. 增加了自动触发dump的功能，此功能是为了配合k8s中环境中使用快速启动，不建议直接使用此功能。
+- 2. 为AArch64平台增加CDS支持
 ## Async Log Backport
 1. JDK-8255756: 修改并简化关闭日志操作，disable_outputs在后续测试中会出现crash，所以需要移植。
 2. JDK-8256178: 给LogFileStreamOutput::write()中用到的锁添加RAII机制，和上游保持一致。
@@ -94,9 +96,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.19.15+7-GA (
 15. JDK-8267517: 为stdout和stderr增加async log功能。
 16. JDK-8288904: 修复内存顺序问题，防止对LogOutputList节点的修改在检查reader前面。
 17. JDK-8305819: 修复LogOutputList并发读写时乱序导致的错误，在读写两侧增加内存屏障。
-## Quickstart
-1. 增加了自动触发dump的功能，此功能是为了配合k8s中环境中使用快速启动，不建议直接使用此功能。
-2. 为AArch64平台增加CDS支持
 
 ## GC Backport
 1. JDK-8297247: 加入G1的Remark和Cleanup阶段的GarbageCollectorMXBean

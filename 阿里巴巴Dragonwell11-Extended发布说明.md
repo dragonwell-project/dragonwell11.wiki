@@ -4,7 +4,7 @@ openjdk version "11.0.19.15" 2023-04-18
 OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.19.15+7-GA (build 11.0.19.15+7)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.19.15+7-GA (build 11.0.19.15+7, mixed mode)
 ```
-# Feature
+# 特性
 ## VectorAPI Backport
 1. 提供了1st incubator VectorAPI。JDK用户可以通过VectorAPI来使用向量化运算来提升性能。
 这些API在运行时能够可靠地编译为当前支持的CPU架构上的最佳向量化指令，从而获得优于同等标量计算的性能。

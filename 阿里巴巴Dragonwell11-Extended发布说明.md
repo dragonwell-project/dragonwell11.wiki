@@ -1,3 +1,30 @@
+# 11.0.20.16
+```
+openjdk version "11.0.20.16" 2023-07-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.20.16+8-GA (build 11.0.20.16+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.20.16+8-GA (build 11.0.20.16+8, mixed mode)
+```
+
+# 特性
+## JIT
+1. 对于MethodHandle，通过receiver的推断类型，提升inline的判断，提升MH的性能表现
+2. 提升inline的表现，取消根据绝对调用次数进行inline的判断逻辑
+
+## Runtime
+1. 修复 `_do_not_unlock_if_synchronized` 机制引发的丢锁
+
+# 提交记录
+|                                                summary                                                 |                                    cr                                     |
+|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                                   |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Backport] 8272873: C2: Inlining should not depend on absolute call site counts                         |[Issue#635]( https://github.com/dragonwell-project/dragonwell11/issues/635)|
+|[Wisp] Fix potential issues: unbalanced monitors and killed arrayoop pending_unpark                     |[Issue#619]( https://github.com/dragonwell-project/dragonwell11/issues/619)|
+|[Backport] 8269285: Crash/miscompile in CallGenerator::for_method_handle_inline after JDK-8191998       |[Issue#636]( https://github.com/dragonwell-project/dragonwell11/issues/636)|
+|[Backport] 8192001: C2: inlining through dispatching MH linkers ignores speculative type of the receiver|[Issue#635]( https://github.com/dragonwell-project/dragonwell11/issues/635)|
+|[Backport] 8191998: C2: inlining through MH linkers drops speculative part of argument types            |[Issue#634]( https://github.com/dragonwell-project/dragonwell11/issues/634)|
+
+
+
 # 11.0.19.15
 ```
 openjdk version "11.0.19.15" 2023-04-18

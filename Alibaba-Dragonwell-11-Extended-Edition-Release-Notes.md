@@ -1,3 +1,29 @@
+# 11.0.20.16
+```
+openjdk version "11.0.20.16" 2023-07-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.20.16+8-GA (build 11.0.20.16+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.20.16+8-GA (build 11.0.20.16+8, mixed mode)
+```
+# Feature
+## JIT
+1. When inlining through MethodHandle calls, C2 can improve inlining decisions by taking speculative types into account.
+2. C2 will not depend on absolute call site counts in its inlining decisions and continue using InlineFrequencyRatio instead.
+
+## Runtime
+1. Fix lost lock caused by `_do_not_unlock_if_synchronized` mechanism
+
+# Commit logs
+|                                                summary                                                 |                                    cr                                     |
+|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                                   |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Backport] 8272873: C2: Inlining should not depend on absolute call site counts                         |[Issue#635]( https://github.com/dragonwell-project/dragonwell11/issues/635)|
+|[Wisp] Fix potential issues: unbalanced monitors and killed arrayoop pending_unpark                     |[Issue#619]( https://github.com/dragonwell-project/dragonwell11/issues/619)|
+|[Backport] 8269285: Crash/miscompile in CallGenerator::for_method_handle_inline after JDK-8191998       |[Issue#636]( https://github.com/dragonwell-project/dragonwell11/issues/636)|
+|[Backport] 8192001: C2: inlining through dispatching MH linkers ignores speculative type of the receiver|[Issue#635]( https://github.com/dragonwell-project/dragonwell11/issues/635)|
+|[Backport] 8191998: C2: inlining through MH linkers drops speculative part of argument types            |[Issue#634]( https://github.com/dragonwell-project/dragonwell11/issues/634)|
+
+
+
 # 11.0.19.15
 ```
 openjdk version "11.0.19.15" 2023-04-18

@@ -1,3 +1,36 @@
+# 11.0.20.17
+```
+openjdk version "11.0.20.17" 2023-07-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.20.17+8-GA (build 11.0.20.17+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.20.17+8-GA (build 11.0.20.17+8, mixed mode) 
+```
+# 特性
+## GC
+- Backport 了JEP346，帮助及时回收未使用的Uncommitted Memory给系统。增加2个新的jvm参数G1PeriodicGCInterval和G1PeriodicGCSystemLoadThreshold，表示如果程序在最近G1PeriodicGCInterval没有触发过gc且最近1分钟内系统load低于G1PeriodicGCSystemLoadThreshold则触发一次old gc后回收内存。更多信息请参见[JEP346](https://openjdk.org/jeps/346)。
+## EagerAppCDS
+- 修复自研测试用例TestExecStartupProbe.java超时问题。
+## HeapDump
+- 新增双阶段heapdump，显著降低heapdump期间应用暂停时间 
+## JIT
+- 调整code cache的segment布局以减少长跳转，从而降低code cache的内存使用率
+- Backport C2的patch，提升JIT生成的代码性能
+# 提交记录
+|                                            summary                                             |                                    cr                                     |
+|------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                           |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[HeapDump] Optimize segmented heap file merging phase                                           |[Issue#630]( https://github.com/dragonwell-project/dragonwell11/issues/630)                   |
+|[Backport] 8280872: Reorder code cache segments to improve code density                         |[Issue#664]( https://github.com/dragonwell-project/dragonwell11/issues/664)                   |
+|[Backport] 8210853: JIT: C2 doesn't skip post barrier for new allocated objects                 |[Issue#658]( https://github.com/dragonwell-project/dragonwell11/issues/658)   |
+|[Backport] 8212883: Setting a double manageable flag with jcmd/jinfo crashes the JVM            |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 8218880: G1 crashes when issuing a periodic GC while the GCLocker is held            |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] JEP346 and bug fixes                                                                 |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 6490394 and 8213898                                                                  |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 8071913: Filter out entries to free/uncommitted regions during iteration             |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 8231412: C2: InitializeNode::detect_init_independence() bails out on simple IR shapes|[Issue#660]( https://github.com/dragonwell-project/dragonwell11/issues/660)   |
+|[Backport] 8276673: Optimize abs operations in C2 compiler                                      |[Issue#648]( https://github.com/dragonwell-project/dragonwell11/issues/648)   |
+|[Backport] Two phase segmented heap dump                                                        |[Issue#630]( https://github.com/dragonwell11/issues/630)                   |
+|[EagerAppCDS] extend time for testcase TestExecStartupProbe                                     |[Issue#655]( https://github.com/dragonwell-project/dragonwell11/issues/655)|
+
 # 11.0.20.16
 ```
 openjdk version "11.0.20.16" 2023-07-18

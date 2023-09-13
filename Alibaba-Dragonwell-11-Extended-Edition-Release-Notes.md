@@ -1,3 +1,36 @@
+# 11.0.20.17
+```
+openjdk version "11.0.20.17" 2023-07-18
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.20.17+8-GA (build 11.0.20.17+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.20.17+8-GA (build 11.0.20.17+8, mixed mode)
+```
+# Feature
+## GC
+- Backport JEP346 Promptly Return Unused Committed Memory from G1. This involves two new jvm options, G1PeriodicGCInterval and G1PeriodicGCSystemLoadThreshold. G1 triggers a periodic garbage collection if more than G1PeriodicGCInterval milliseconds have passed since any previous garbage collection pause and there is no concurrent cycle in progress at this point, and average one-minute system load value as returned by the getloadavg() call on the JVM host system (e.g. container) is below G1PeriodicGCSystemLoadThreshold. See [JEP346](https://openjdk.org/jeps/346) for more informantion.
+## EagerAppCDS
+- Extend time for the testcase TestExecStartupProbe.java.
+## HeapDump
+- Introduce the two-phase segmented heap dump to significantly alleviate heap dump STW pain
+## JIT
+- Reorder segment layout of code cache to avoid long jumps and trampolines, therefore decrease code cache memory usage
+- Backport C2 patches to improve JIT generated code.
+# Commit logs
+|                                            summary                                             |                                    cr                                     |
+|------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                           |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[HeapDump] Optimize segmented heap file merging phase                                           |[Issue#630]( https://github.com/dragonwell-project/dragonwell11/issues/630)                   |
+|[Backport] 8280872: Reorder code cache segments to improve code density                         |[Issue#664]( https://github.com/dragonwell-project/dragonwell11/issues/664)                   |
+|[Backport] 8210853: JIT: C2 doesn't skip post barrier for new allocated objects                 |[Issue#658]( https://github.com/dragonwell-project/dragonwell11/issues/658)   |
+|[Backport] 8212883: Setting a double manageable flag with jcmd/jinfo crashes the JVM            |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 8218880: G1 crashes when issuing a periodic GC while the GCLocker is held            |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] JEP346 and bug fixes                                                                 |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 6490394 and 8213898                                                                  |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 8071913: Filter out entries to free/uncommitted regions during iteration             |[Issue#662]( https://github.com/dragonwell-project/dragonwell11/issues/662)|
+|[Backport] 8231412: C2: InitializeNode::detect_init_independence() bails out on simple IR shapes|[Issue#660]( https://github.com/dragonwell-project/dragonwell11/issues/660)   |
+|[Backport] 8276673: Optimize abs operations in C2 compiler                                      |[Issue#648]( https://github.com/dragonwell-project/dragonwell11/issues/648)   |
+|[Backport] Two phase segmented heap dump                                                        |[Issue#630]( https://github.com/dragonwell11/issues/630)                   |
+|[EagerAppCDS] extend time for testcase TestExecStartupProbe                                     |[Issue#655]( https://github.com/dragonwell-project/dragonwell11/issues/655)|
+
 # 11.0.20.16
 ```
 openjdk version "11.0.20.16" 2023-07-18

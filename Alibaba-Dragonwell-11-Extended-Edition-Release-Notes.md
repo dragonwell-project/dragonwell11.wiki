@@ -1,3 +1,52 @@
+# 11.0.21.18
+```
+openjdk version "11.0.21.18" 2023-10-17
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.21.18+9-GA (build 11.0.21.18+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.21.18+9-GA (build 11.0.21.18+9, mixed mode)
+
+```
+# Feature
+## Runtime
+### Provide the feature of JEP 450: Compact Object Headers
+- Use -XX:+UseCompactObjectHeaders to enable object header compaction which will typically reduce memory occupation of Java objects by 10%. Only supports G1 GC and Parallel GC.
+### Backport JDK-8241825 and JDK-8246689
+- Decouple compressed oops and compressed class pointers on x86 and aarch64
+## Serviceability
+### HeapDump Bug fix
+- Segment file can not deleted on Windows
+# Commit logs
+|                                             summary                                              |                                    cr                                     |
+|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                             |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Revert] Backout [Backport] 8139457: Relax alignment of array elements                            |[Issue#743]( https://github.com/dragonwell-project/dragonwell11/issues/743)|
+|[Backport] 8305895: Fix G1 root region scanning crash of original 8305895 backport                |[Issue#755]( https://github.com/dragonwell-project/dragonwell11/issues/755)|
+|[Backport] 8305895: Fix a -UseTLAB crash of original 8305895 backport                             |[Issue#747]( https://github.com/dragonwell-project/dragonwell11/issues/747)|
+|[Backport] 8291555: Fix jvmti of original 8291555 backport                                        |[Issue#748]( https://github.com/dragonwell-project/dragonwell11/issues/748)|
+|[EagerAppCDS] fix compile bugs in testcase                                                        |[Issue#731]( https://github.com/dragonwell-project/dragonwell11/issues/731)|
+|[Backport] 8139457: Relax alignment of array elements                                             |[Issue#727]( https://github.com/dragonwell-project/dragonwell11/issues/727)|
+|[Backport] 8305895: Implementation: JEP 450: Compact Object Headers                               |[Issue#721]( https://github.com/dragonwell-project/dragonwell11/issues/721)|
+|[Misc] Update dragonwell standard commit template                                                 |[Issue#724]( https://github.com/dragonwell-project/dragonwell11/issues/724)|
+|[Backport] Fix new fast-locking is_lock_owned of backport of 8291555                              |[Issue#679]( https://github.com/dragonwell-project/dragonwell11/issues/679)|
+|[Backport] 8319053: Segment dump files remain after parallel heap dump on Windows                 |[Issue#714](https://github.com/dragonwell-project/dragonwell11/issues/714) |
+|[Backport] 8283710: JVMTI: Use BitSet for object marking                                          |[Issue#704]( https://github.com/dragonwell-project/dragonwell11/issues/704)|
+|[EagerAppCDS] Add a EagerAppCDS testcase that test when source is null                            |[Issue#710]( https://github.com/dragonwell-project/dragonwell11/issues/710)|
+|[Backport] Fix windows build failure                                                              |[Issue#704]( https://github.com/dragonwell-project/dragonwell11/issues/704)|
+|[Backport] 8275415: Prepare Leak Profiler for Lilliput                                            |[Issue#704]( https://github.com/dragonwell-project/dragonwell11/issues/704)|
+|[Backport] 8234173: assert(loader != __null && oopDesc::is_oop(loader)) failed: loader must be oop|[Issue#704]( https://github.com/dragonwell-project/dragonwell11/issues/704)|
+|[Wisp] Support new fast locking from backport of 8291555                                          |[Issue#697]( https://github.com/dragonwell-project/dragonwell11/issues/697)|
+|[Backport] 8305898: Alternative self-forwarding mechanism                                         |[Issue#692]( https://github.com/dragonwell-project/dragonwell11/issues/692)|
+|[Backport] Missing monitor inflation log                                                          |[Issue#679]( https://github.com/dragonwell-project/dragonwell11/issues/679)|
+|[Backport] 8305896: Alternative full GC forwarding                                                |[Issue#683]( https://github.com/dragonwell-project/dragonwell11/issues/683)|
+|[Backport] C2CodeStubList should be ResourceObj                                                   |[Issue#685]( https://github.com/dragonwell-project/dragonwell11/issues/685)|
+|[EagerAppCDS] Fix unstable test case TestExecStartupProbe                                         |[Issue#687]( https://github.com/dragonwell-project/dragonwell11/issues/687)|
+|[GC] Avoid testing TestSoftMaxHeapSizeFlag.java while using other GCs                             |[Issue#332]( https://github.com/alibaba/dragonwell11/issues/332)           |
+|[Backport] 8291555: Implement alternative fast-locking scheme                                     |[Issue#679]( https://github.com/dragonwell-project/dragonwell11/issues/679)|
+|[Backport] 8246689: Enable independent compressed oops/class ptrs on Aarch64                      |[Issue#677]( https://github.com/dragonwell-project/dragonwell11/issues/677)|
+|[Backport] 8241825: Make compressed oops and compressed class pointers independent(x86_64)        |[Issue#669]( https://github.com/dragonwell-project/dragonwell11/issues/669)|
+|[Misc] Update riscv build environment                                                             |[Issue#674]( https://github.com/dragonwell-project/dragonwell11/issues/674)|
+|[Misc] Fix CI workflow                                                                            |[Issue#674]( https://github.com/dragonwell-project/dragonwell11/issues/674)|
+
+
 # 11.0.20.17
 ```
 openjdk version "11.0.20.17" 2023-07-18

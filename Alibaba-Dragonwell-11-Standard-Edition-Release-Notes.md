@@ -1,3 +1,17 @@
+# 11.0.22.18
+```
+openjdk version "11.0.22.18" 2024-01-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-11.0.22.18+7-GA (build 11.0.22.18+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-11.0.22.18+7-GA (build 11.0.22.18+7, mixed mode)
+
+```
+# Commit logs
+|                                    summary                                     |                                    cr                                     |
+|--------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                           |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|Merge pull request #784 from dragonwell-project/dragonwell_standard-11.0.22.18.7|[CR#784](https://github.com/dragonwell-project/dragonwell11/pull/784)      |
+
+
 # 11.0.21.17
 ```
 openjdk version "11.0.21.17" 2023-10-17

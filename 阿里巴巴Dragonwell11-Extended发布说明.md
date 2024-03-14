@@ -10,7 +10,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.21.18+9-GA (
 ### 提供了JEP 450: Compact Object Headers的功能
 - 使用-XX:+UseCompactObjectHeaders开启对象头压缩，一般可以节约10%左右的Java对象内存占用，并可能提升程序性能。目前仅支持G1GC和ParallelGC
 ### 移植了JDK-8241825和JDK-8246689
-- 在x86和aarch64平台解耦了ompressed oops and compressed class pointers
+- 在x86和aarch64平台解耦了compressed oops and compressed class pointers
 ## Serviceability
 ### HeapDump问题修复
 - 修复了Windows上HeapDump分段转储无法删除分段文件的问题

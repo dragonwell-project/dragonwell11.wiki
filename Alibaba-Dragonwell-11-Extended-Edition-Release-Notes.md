@@ -1,3 +1,31 @@
+# 11.0.22.19
+```
+openjdk version "11.0.22.19" 2024-01-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.22.19+7-ga (build 11.0.22.19+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.22.19+7-ga (build 11.0.22.19+7, mixed mode)
+
+```
+# Feature
+## JIT
+- Backport 8266074, 8065760, 8036580, introduce new CHA implementation which relies on vtable information when looking for a monomorphic target method
+- Backport 8225776, optimize branch frequency of G1's write post-barrier in C2
+- Backport 8254723, support generating Linux perf map files during exiting of JVM with option -XX:+DumpPerfMapAtExit or during runtime with jcmd <pid> Compiler.perfmap
+### AArch64
+- Backport 8307352, optimize the loops in itable stub to improve performance
+# Commit logs
+|                                           summary                                           |                                    cr                                     |
+|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                        |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[GC] Fix a test failure on G1 Concurrent GC MXBean (#789)                                    |[Issue#790]( https://github.com/dragonwell-project/dragonwell11/issues/790)|
+|[JIT] Change option UseVtableBasedCHA to product                                             |[Issue#774]( https://github.com/dragonwell-project/dragonwell11/issues/774)|
+|[JIT] Disable UseVtableBasedCHA by default                                                   |[Issue#774]( https://github.com/dragonwell-project/dragonwell11/issues/774)|
+|[Misc] Add failed test cases to linux-riscv problem list                                     |[Issue#770]( https://github.com/dragonwell-project/dragonwell11/issues/770)|
+|[Backport] 8307352: AARCH64: Improve itable_stub (#764)                                      |[Issue#763]( https://github.com/dragonwell-project/dragonwell11/issues/763)|
+|[Backport] 8232828: AArch64: compiler/c2/aarch64/TestVolatilesG1.java fails after JDK-8225776|[Issue#766]( https://github.com/dragonwell-project/dragonwell11/issues/766)|
+|[Backport] 8225776: Optimize branch frequency of G1's write post-barrier in C2               |[Issue#766]( https://github.com/dragonwell-project/dragonwell11/issues/766)|
+|[Backport] 8254723: add diagnostic command to write Linux perf map file                      |[Issue#744]( https://github.com/dragonwell-project/dragonwell11/issues/744)|
+
+
 # 11.0.21.18
 ```
 openjdk version "11.0.21.18" 2023-10-17

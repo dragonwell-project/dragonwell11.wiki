@@ -1,3 +1,30 @@
+# 11.0.22.19
+```
+openjdk version "11.0.22.19" 2024-01-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.22.19+7-ga (build 11.0.22.19+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.22.19+7-ga (build 11.0.22.19+7, mixed mode)
+
+```
+# 特性
+## JIT
+- Backport 8266074, 8065760, 8036580, 在进行inline分析时，如果通过类继承结构分析发现被调用方法只有一个实现，则可以进行inline提升性能，可以使用选项-XX:+UseVtableBasedCHA打开该优化
+- Backport 8225776, 将C2中对G1 post-barrier的布局移动到冷路径，使用G1 GC时性能会有提升
+- Backport 8254723, 支持导出JIT编译方法的符号信息用于perf等使用， 可通过选项-XX:+DumpPerfMapAtExit在进程结束时导出或者在运行过程中使用命令jcmd <pid> Compiler.perfmap导出
+### AArch64
+- Backport 8307352，优化itable stub里的搜索循环来提高性能。
+# 提交记录
+|                                           summary                                           |                                    cr                                     |
+|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                        |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[GC] Fix a test failure on G1 Concurrent GC MXBean (#789)                                    |[Issue#790]( https://github.com/dragonwell-project/dragonwell11/issues/790)|
+|[JIT] Change option UseVtableBasedCHA to product                                             |[Issue#774]( https://github.com/dragonwell-project/dragonwell11/issues/774)|
+|[JIT] Disable UseVtableBasedCHA by default                                                   |[Issue#774]( https://github.com/dragonwell-project/dragonwell11/issues/774)|
+|[Backport] 8307352: AARCH64: Improve itable_stub (#764)                                      |[Issue#763]( https://github.com/dragonwell-project/dragonwell11/issues/763)|
+|[Backport] 8232828: AArch64: compiler/c2/aarch64/TestVolatilesG1.java fails after JDK-8225776|[Issue#766]( https://github.com/dragonwell-project/dragonwell11/issues/766)|
+|[Backport] 8225776: Optimize branch frequency of G1's write post-barrier in C2               |[Issue#766]( https://github.com/dragonwell-project/dragonwell11/issues/766)|
+|[Backport] 8254723: add diagnostic command to write Linux perf map file                      |[Issue#744]( https://github.com/dragonwell-project/dragonwell11/issues/744)|
+
+
 # 11.0.21.18
 ```
 openjdk version "11.0.21.18" 2023-10-17

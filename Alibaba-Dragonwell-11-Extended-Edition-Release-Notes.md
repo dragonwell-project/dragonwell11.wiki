@@ -1,3 +1,30 @@
+# 11.0.23.20
+```
+openjdk version "11.0.23.20" 2024-04-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.23.20+9-ga (build 11.0.23.20+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.23.20+9-ga (build 11.0.23.20+9, mixed mode)
+
+```
+## Feature
+### Runtime
+#### Add array support for -XX:+UseCompactObjectHeaders
+- Arrays now have compact layout with -XX:+UseCompactObjectHeaders
+### Refact
+#### Linux/RISCV
+- code to sync with upstream OpenJDK11u-riscv-port
+## Commit logs
+|                                           summary                                            |                                    cr                                     |
+|----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                         |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Misc] Disable ArrayBaseOffsets.java#no-coh-no-ccp when test with -XX:+UseCompactObjectHeaders|[Issue#812]( https://github.com/dragonwell-project/dragonwell11/issues/812)|
+|Merge pull request #811 from dragonwell-project/dragonwell_extended-11.0.23.20.9              |[CR#811](https://github.com/dragonwell-project/dragonwell11/pull/811)      |
+|[GC] Fix & optimize arrayEquals on AArch64 (#743)                                             |[Issue#743]( https://github.com/dragonwell-project/dragonwell11/issues/743)|
+|[Backport] 8139457: Relax alignment of array elements                                         |[Issue#727]( https://github.com/dragonwell-project/dragonwell11/issues/727)|
+|[Backport] 8276799: Implementation of JEP 422: Linux/RISC-V Port                              |[CR#800]( https://github.com/dragonwell-project/dragonwell11/pull/800)     |
+|[Misc] Update CI configuration                                                                |[Issue#796]( https://github.com/dragonwell-project/dragonwell11/issues/796)|
+|[Misc] Test CdsDifferentCompactObjectHeaders.java should only run with supported GC           |[Issue#794]( https://github.com/dragonwell-project/dragonwell11/issues/794)|
+
+
 # 11.0.22.19
 ```
 openjdk version "11.0.22.19" 2024-01-16

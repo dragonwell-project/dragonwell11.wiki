@@ -1,3 +1,11 @@
+# 11.0.23.19
+```
+openjdk version "11.0.23.19" 2024-04-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-11.0.23.19+9-GA (build 11.0.23.19+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-11.0.23.19+9-GA (build 11.0.23.19+9, mixed mode)
+
+```
+
 # 11.0.22.18
 ```
 openjdk version "11.0.22.18" 2024-01-16

@@ -1,3 +1,40 @@
+# 11.0.24.21
+```
+openjdk version "11.0.24.21" 2024-07-16
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.24.21+8-GA (build 11.0.24.21+8)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.24.21+8-GA (build 11.0.24.21+8, mixed mode)
+
+```
+## 特性
+### Runtime
+#### java.math
+- 优化了BigDecimal类在大数据场景下的性能，可通过UseBigDecimalOpt使用本优化
+### GC
+#### ParallelGC
+- 优化了重IO场景下的表现，可通过UseIOPrioritySizePolicy使用本优化
+- Backport了8246718，在ParallelGC拷贝活对象到survivor区前先执行prefetch，优化GC性能
+#### G1
+- 增加G1BarrierSimple选项，优化G1 barrier代码提升吞吐性能
+### JIT
+#### CodeCache
+- 增加ReduceNMethodSize选项，打开后可以减少CodeCache的使用量，提升性能，默认关闭。
+## 提交记录
+|                                        summary                                        |                                    cr                                     |
+|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                  |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Misc] optimize BigDecimal.divide                                                      |[Issue#848]( https://github.com/dragonwell-project/dragonwell11/issues/848)|
+|[GC] Fix data type in IOPrioritySizePolicy                                             |[Issue#855]( https://github.com/dragonwell-project/dragonwell11/issues/855)|
+|[GC] Fix an assertion that assumed ICBuffer should be cleaned                          |[Issue#850]( https://github.com/dragonwell-project/dragonwell11/issues/850)|
+|[GC] Fix option type in IOPrioritySizePolicy                                           |[CR#852]( https://github.com/dragonwell-project/dragonwell11/pull/852)     |
+|[GC] Add IO related size policy for Parallel GC                                        |[CR#847]( https://github.com/dragonwell-project/dragonwell11/pull/847)     |
+|[JIT] Backport: 8331087: Move immutable nmethod data from CodeCache                    |[Issue#842]( https://github.com/dragonwell-project/dragonwell11/issues/842)|
+|[Misc] Reduce runner permissions                                                       |[Issue#840]( https://github.com/dragonwell-project/dragonwell11/issues/840)|
+|[Backport] 8246718: ParallelGC should not check for forward objects for copy task queue|[CR#804]( https://github.com/dragonwell-project/dragonwell11/pull/804)     |
+|[GC] Add option G1BarrierSimple to use simple g1 post barrier                          |[Issue#828]( https://github.com/dragonwell-project/dragonwell11/issues/828)|
+|[GC] Disable ArrayBaseOffsets.java on risc64                                           |[Issue#814]( https://github.com/dragonwell-project/dragonwell11/issues/814)|
+|[GC] Disable ArrayBaseOffsets.java on risc64                                           |[Issue#814]( https://github.com/dragonwell-project/dragonwell11/issues/814)|
+
+
 # 11.0.23.20
 ```
 openjdk version "11.0.23.20" 2024-04-16

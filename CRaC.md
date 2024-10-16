@@ -498,10 +498,11 @@ public void afterRestore(Context<? extends Resource> context) throws Exception {
   b. socket以及epoll等：参考： [网络相关适配](#网络相关)
 2. 如果没有异常,则有可能是criu执行过程中发生错误，检查-XX:CRaCCheckpointTo指定的目录中dump4.log查看是否有错误。
 如下是常见的问题：
-| 现象      | 解决方法|
-| ----------- | ----------- |
-| Error (compel/src/lib/infect.c:261): The criu itself is within dumped tree.      | 确保checkpoint的java进程的pid不能为1       |
-| (00.006081) Error (criu/files-reg.c:1735): Build-ID (For validation) could not be obtained for file /var/db/nscd/hosts because can't open the file   | 目前checkpoint时还不能处理使用nscd cache的情况下。需要关闭nscd cache再进行checkpoint。方法如下:
+`Error (compel/src/lib/infect.c:261): The criu itself is within dumped tree.`
+确保checkpoint的java进程的pid不能为1  
+
+`(00.006081) Error (criu/files-reg.c:1735): Build-ID (For validation) could not be obtained for file /var/db/nscd/hosts because can't open the file`
+目前checkpoint时还不能处理使用nscd cache的情况下。需要关闭nscd cache再进行checkpoint。方法如下:
 1. 修改/etc/nscd.conf,将passwd和hosts对应的enable-cache设置为no
 2. 重启nscd服务，service nscd restart        |
 ## restore出错

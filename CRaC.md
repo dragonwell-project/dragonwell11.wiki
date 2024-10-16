@@ -510,16 +510,11 @@ public void afterRestore(Context<? extends Resource> context) throws Exception {
 如下是常见的问题：
 | 现象      | 解决方法|
 | ----------- | ----------- |
-| criu日志中/proc/sys read-only | criu在恢复时需要确保pid与checkpoint时一致，如果内核不支持clone3指定tid，则需要通过修改/proc/sys/kernel/ns_last_pid来控制新的进程(线程的)id，但是如果/proc/sys是只读挂载，则无法修改就会出现restore失败。
-解决方法：以只读方式重新挂载
-mount -o rw,remount proc /proc
-mount -o rw,remount proc /proc/sys|
+| criu日志中/proc/sys read-only | criu在恢复时需要确保pid与checkpoint时一致，如果内核不支持clone3指定tid，则需要通过修改/proc/sys/kernel/ns_last_pid来控制新的进程(线程的)id，但是如果/proc/sys是只读挂载，则无法修改就会出现restore失败。解决方法：以只读方式重新挂载mount -o rw,remount proc /procmount -o rw,remount proc /proc/sys|
 |open file: **/metadata for read failed, error:|checkpoint失败了，快照没有生成成功，请先确保checkpoint成功|
 |vm version ** != **|checkpoint时运行的Java与restore的java版本不一致|
 |CPU instruction capabilities which JVM used do not match run time|restore的环境中CPU缺少在checkpoint环境中JIT code中使用的指令
-|tty: Don't have tty to inherit session from, aborting|这是由于在checkpoint是没有关闭进程的标准输入对应的tty导致，可以在checkpoint和restore时将标准输入不再关联tty.
-setsid java xxx < /dev/null &> run.log
-上述命令会重新创建一个session,并且把输入用/dev/null代替，这时标准输出和错误都会写到run.log中|
+|tty: Don't have tty to inherit session from, aborting|这是由于在checkpoint是没有关闭进程的标准输入对应的tty导致，可以在checkpoint和restore时将标准输入不再关联tty.setsid java xxx < /dev/null &> run.log.上述命令会重新创建一个session,并且把输入用/dev/null代替，这时标准输出和错误都会写到run.log中|
 |容器中恢复以后标准错误和输出没有内容|在checkpoint时 -XX:CRaCRestoreInheritPipeFds=1,2|
 | Can't dump ghost file ** of 5693440 size, increase limit|根据提示大小调整如下环境变量的上限export CRAC_CRIU_OPTS="--ghost-limit=10M|
 |restore时指定的main的参数不生效|restore时是从checkpoint往后执行，所以main的参数并不会重新读取。CRaC提供了重新读取system properties的方式，可以将main的参数通过system properties来指定。|
@@ -537,7 +532,7 @@ setsid java xxx < /dev/null &> run.log
 |-XX:+CRPrintResourcesOnCheckpoint |在checkpoint之前打印所有的fd信息 |
 |-XX:CRaCIgnoredFileDescriptors |例如：-XX:CRaCIgnoredFileDescriptors=3表示在checkpoint时忽略fd为3文件
 这个选项用于处理通过-Xloggc:gc.log的打开的gc.log文件,在checkpoint时通过这个选项，可以不用关闭。在恢复的时候，文件需要存在即可，不需要像其它文件要确定file size完全一致。 |
-|-XX:CRaCRestoreInheritPipeFds |例如-XX:CRaCRestoreInheritPipeFds= 1,2
+|-XX:CRaCRestoreInheritPipeFds |例如-XX:CRaCRestoreInheritPipeFds=1,2
 用于在容器环境中Java进程的fd为1,2可能是管道,这样容器运行时可以通过管道获取到进程的标准输出和错误。
 此选项用于在恢复时对于从父进程的fd保留,不做恢复。|
 |-XX:+CRaCUnprivileged | 以unprivileged模式运行,在此模式运行时需要对${JAVA_HOME}/lib/criu设置相应的capability才可以运行。

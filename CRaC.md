@@ -1,5 +1,5 @@
 # 概述
-CRaC(Coordinated Restore at Checkpoint)是一个可以实现Java极速启动的技术，可以实现10x甚至更多的启动性能提升。但是CRaC的使用并不像JDK中其它特性通过调整选项即可开启，它的使用涉及JVM选项、用户代码的适配甚至CI/CD流程的修改。
+CRaC(Coordinated Restore at Checkpoint)是一个可以实现Java极速启动的技术，可以实现10x甚至更多的启动性能提升。
 # Hello CRaC
 在本文中通过对spring petclinc应用使用CRaC了解基本使用流程。
 ## 准备环境
@@ -477,7 +477,7 @@ public class FooServer extends Thread {
 ## 三方库
 1. 检查三方库的官方release notes，确认是否已经CRaC适配了，如果已经适配，则更新版本即可
 2. 应用代码中使用三方库的入口处，是否可以start或者stop。例如netty可以在应用代码进行start和stop server
-3. 检查三方库的配置项说明， 是否可以关闭一些不必要但是会导致无法checkpoint的资源。以log4j的jmx为例，如果应用不使用此特性，可以通过-Dlog4j2.disable.jmx=true关闭
+3. 检查三方库的配置项说明，是否可以关闭一些不必要但是会导致无法checkpoint的资源。以log4j的jmx为例，如果应用不使用此特性，可以通过-Dlog4j2.disable.jmx=true关闭
 ## classpath
 对于PaaS类的应用有时会支持用户自定义的jar,在这种情况下checkpoint时无法知道用户最终会使用的jar，所以在restore时会出现class path与checkpoint不一致的情况，提供了如下的API在恢复的上下文时更新class path。
 ```
@@ -494,8 +494,8 @@ public void afterRestore(Context<? extends Resource> context) throws Exception {
 # 错误处理
 ## checkpoint出错
 1. 先检查标准错误输出是否有打印异常堆栈，异常主要包括如下几类：
-  a. BAD: opened by application: 表示应用打开了文件，但是在checkpoint是没有关闭，参考：[文件相关适配](#文件相关)
-  b. socket以及epoll等：参考： [网络相关适配](#网络相关)
+  - BAD: opened by application: 表示应用打开了文件，但是在checkpoint是没有关闭，参考：[文件相关适配](#文件相关)
+  - socket以及epoll等：参考： [网络相关适配](#网络相关)
 2. 如果没有异常,则有可能是criu执行过程中发生错误，检查-XX:CRaCCheckpointTo指定的目录中dump4.log查看是否有错误。
 如下是常见的问题：
 ```
@@ -513,17 +513,51 @@ Error (compel/src/lib/infect.c:261): The criu itself is within dumped tree.
 1. 先检查标准错误输出是否有异常
 2. 如果第一步没有报错，则可能是criu在restore的过程中出错，通过设置环境变量设置restore的日志:export CRAC_CRIU_OPTS="-o restore.log -vvvv"
 如下是常见的问题：
-| 现象      | 解决方法|
-| ----------- | ----------- |
-| criu日志中/proc/sys read-only | criu在恢复时需要确保pid与checkpoint时一致，如果内核不支持clone3指定tid，则需要通过修改/proc/sys/kernel/ns_last_pid来控制新的进程(线程的)id，但是如果/proc/sys是只读挂载，则无法修改就会出现restore失败。解决方法：以只读方式重新挂载mount -o rw,remount proc /procmount -o rw,remount proc /proc/sys|
-|open file: **/metadata for read failed, error:|checkpoint失败了，快照没有生成成功，请先确保checkpoint成功|
-|vm version ** != **|checkpoint时运行的Java与restore的java版本不一致|
-|CPU instruction capabilities which JVM used do not match run time|restore的环境中CPU缺少在checkpoint环境中JIT code中使用的指令
-|tty: Don't have tty to inherit session from, aborting|这是由于在checkpoint是没有关闭进程的标准输入对应的tty导致，可以在checkpoint和restore时将标准输入不再关联tty.setsid java xxx < /dev/null &> run.log.上述命令会重新创建一个session,并且把输入用/dev/null代替，这时标准输出和错误都会写到run.log中|
-|容器中恢复以后标准错误和输出没有内容|在checkpoint时 -XX:CRaCRestoreInheritPipeFds=1,2|
-| Can't dump ghost file ** of 5693440 size, increase limit|根据提示大小调整如下环境变量的上限export CRAC_CRIU_OPTS="--ghost-limit=10M|
-|restore时指定的main的参数不生效|restore时是从checkpoint往后执行，所以main的参数并不会重新读取。CRaC提供了重新读取system properties的方式，可以将main的参数通过system properties来指定。|
-|Pid xxx do not match exptected xxx|pid被其它进程占用了，可以在checkpoint时运行若干次shell命令,空出一段pid避免restore时冲突|
+```
+criu日志中/proc/sys read-only
+```
+criu在恢复时需要确保pid与checkpoint时一致，如果内核不支持clone3指定tid，则需要通过修改/proc/sys/kernel/ns_last_pid来控制新的进程(线程的)id，但是如果/proc/sys是只读挂载，则无法修改就会出现restore失败。解决方法：以只读方式重新挂载mount -o rw,remount proc /procmount -o rw,remount proc /proc/sys
+
+```
+open file: **/metadata for read failed, error:
+```
+checkpoint失败了，快照没有生成成功，请先确保checkpoint成功
+
+```
+vm version ** != **
+```
+checkpoint时运行的Java与restore的java版本不一致
+
+```
+CPU instruction capabilities which JVM used do not match run time
+```
+restore的环境中CPU缺少在checkpoint环境中JIT code中使用的指令
+
+```
+tty: Don't have tty to inherit session from, aborting
+```
+这是由于在checkpoint是没有关闭进程的标准输入对应的tty导致，可以在checkpoint和restore时将标准输入不再关联tty.setsid java xxx < /dev/null &> run.log.上述命令会重新创建一个session,并且把输入用/dev/null代替，这时标准输出和错误都会写到run.log中
+
+```
+容器中恢复以后标准错误和输出没有内容
+```
+在checkpoint时 -XX:CRaCRestoreInheritPipeFds=1,2
+
+```
+Can't dump ghost file ** of 5693440 size, increase limit
+```
+根据提示大小调整如下环境变量的上限export CRAC_CRIU_OPTS="--ghost-limit=10M
+
+```
+restore时java main方法参数不生效
+```
+restore时是从checkpoint往后执行，所以main的参数并不会重新读取。CRaC提供了重新读取system properties的方式，可以将main的参数通过system properties来指定。
+
+、、、
+Pid xxx do not match exptected xxx
+、、、
+pid被其它进程占用了，可以在checkpoint时运行若干次shell命令,空出一段pid避免restore时冲突
+
 # 配置参考
 ## JVM选项
 | 选项     | 说明|

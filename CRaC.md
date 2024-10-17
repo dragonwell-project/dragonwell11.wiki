@@ -566,8 +566,8 @@ pid被其它进程占用了，可以在checkpoint时运行若干次shell命令,�
 ## JVM选项
 | 选项     | 说明|
 | ----------- | ----------- |
-| -XX:CRaCCheckpointTo= |开启checkpoint并且将快照写入到选项指定目录 |
-| -XX:CRaCRestoreFrom=|从指定选项指定的目录中的快照恢复java进程 |
+| -XX:CRaCCheckpointTo|开启checkpoint并且将快照写入到选项指定目录 |
+| -XX:CRaCRestoreFrom|从指定选项指定的目录中的快照恢复java进程 |
 | -XX:CRaCValidateBeforeRestore| 默认打开，在restore之前校验cpu,jvm的一致性，如果不一致则fail back到正常启动|
 |-XX:+CRTraceStartupTime和-Djdk.crac.trace-startup-time=true | 打印快照的恢复的时间戳 |
 |-Djdk.crac.debug=true | 打印每个Resource在checkpoint以及restore调用的详细信息|

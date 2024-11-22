@@ -1,3 +1,42 @@
+# 11.0.25.22
+```
+openjdk version "11.0.25.22" 2024-10-15
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.25.22+9-GA (build 11.0.25.22+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.25.22+9-GA (build 11.0.25.22+9, mixed mode)
+
+```
+## 特性
+### Runtime
+#### CRaC
+- 支持基于进程快照的快速启动技术CRaC,更多参考:https://github.com/dragonwell-project/dragonwell11/wiki/CRaC
+## 提交记录
+|                                                    summary                                                     |                                    cr                                     |
+|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                                           |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Runtime] CRaC: add @requires for testcases                                                                     |[Issue#887]( https://github.com/dragonwell-project/dragonwell11/issues/887)|
+|[Runtime] CRaC: fix compile error in Alpine Linux                                                               |[Issue#883]( https://github.com/dragonwell-project/dragonwell11/issues/883)|
+|[Misc] Add criu in built jdk                                                                                    |[Issue#870]( https://github.com/dragonwell-project/dragonwell11/issues/870)|
+|[Runtime] CRaC: no need to close the files that open with write&append mode when do checkpointing.              |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: fix the bug that cannot restore pipe fd successful.                                             |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: Restore stdout and stderr when run CRaC in unprivileged docker.                                 |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Fix unstable jdk/crac/recursiveCheckpoint/Test.java                                                   |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: Fixed failed jdk/crac/LazyProps.java testcase.                                                  |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: Resample JMX localhost cache when restore.                                                      |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: Remove checking the OS kernel version when restore                                              |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Fix failed CRaC testcases.                                                                            |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: Support restore pipes.                                                                          |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC: add features support flink checkpoint and restore.                                              |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Avoid thread hang in SafepointSynchronize::begin() by set thread to blocked when write data to client.|[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Fix a CRaC testcase due to interface changes from upstream                                            |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] CRaC support validate OS version, JVM version, CPU features before restore                            |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Fix CRaC failed jtreg testcases and support load CRaC classses lazily.                                |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Fix bugs when test CRaC on presto.                                                                    |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[Runtime] Backport CRaC from CRaC Project(base on JDK17) to AJDK11                                              |[Issue#867]( https://github.com/dragonwell-project/dragonwell11/issues/867)|
+|[JIT] Add presess testcase for mem leak of ReduceNMethodSize                                                    |[Issue#861]( https://github.com/dragonwell-project/dragonwell11/issues/861)|
+|[JIT] Fix mem leak for ReduceNMethodSize                                                                        |[Issue#861]( https://github.com/dragonwell-project/dragonwell11/issues/861)|
+|[Misc] Build Jtreg using JDK on aach64 runners                                                                  |[Issue#858]( https://github.com/dragonwell-project/dragonwell11/issues/858)|
+
+
 # 11.0.24.21
 ```
 openjdk version "11.0.24.21" 2024-07-16

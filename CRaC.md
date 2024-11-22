@@ -3,7 +3,7 @@
 # Hello CRaC
 在本节通过对spring petclinc应用使用CRaC从而了解基本使用流程。
 ## 准备环境
-1. 下载支持CRaC的Java版本,Dragonwell 11需要版本号需要>=_待补充_
+1. 下载支持CRaC的Java版本,Dragonwell 11需要版本号需要>=[11.0.25.22.9](https://github.com/dragonwell-project/dragonwell11/releases/tag/dragonwell-extended-11.0.25.22_jdk-11.0.25-ga)
 2. 准备一台有root权限的Linux机器(支持x86和aarch64),内核版本>=4.19
 ## 准备spring petclinc
 1. 获取spring petclinc代码

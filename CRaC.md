@@ -39,7 +39,7 @@ patch pom.xml <<EOF
      </dependency>
 EOF
 ```
-3. 执行命令`mvn clean packages`进行构建，构建的产物即target/spring-petclinic-2.4.0.BUILD-SNAPSHOT.jar
+3. 执行命令`mvn clean package`进行构建，构建的产物即target/spring-petclinic-2.4.0.BUILD-SNAPSHOT.jar
 ## 准备快照
 1. 执行如下命令: `java -XX:CRaCCheckpointTo=cr -jar spring-petclinic-2.4.0.BUILD-SNAPSHOT.jar`启动spring petclinc
 2. 启动后通过`curl http://127.0.0.1:8080/` 检查是否启动成功

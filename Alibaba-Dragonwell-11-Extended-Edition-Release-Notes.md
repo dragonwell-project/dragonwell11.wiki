@@ -1,3 +1,44 @@
+# 11.0.26.23
+```
+openjdk version "11.0.26.23" 2025-01-21
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.26.23+4-GA (build 11.0.26.23+4)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.26.23+4-GA (build 11.0.26.23+4, mixed mode)
+
+```
+## Feature
+### Runtime
+#### Coroutine
+- Fix crash caused by `get_thread_stat` for wisp threads which do not finish initing
+### JIT
+- inline poly-morphism for stream engines such as Flink, enabled via PolymorphicInlining
+- Optimize adjacent stores into a merged store. Controled by "MergeStores", it's enabled by default.
+- Backport the [fix of secondary super cache issue](https://github.com/openjdk/jdk/pull/18309) on C2 from OpenJDK mainstream. The performance decrease caused by the type checking of super interfaces under multiple threads environment is fixed.
+## Commit logs
+|                                                summary                                                |                                    cr                                     |
+|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                                                                  |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Wisp] fix get_thread_stat for wisp thread                                                             |[Issue#930]( https://github.com/dragonwell-project/dragonwell11/issues/930)|
+|[Backport] 8239429: AbsPathsInImage.java fails in JDK 11u and 14u on Windows                           |[Issue#934]( https://github.com/dragonwell-project/dragonwell11/issues/934)|
+|[JIT] expose polymorphic deoptimize reason                                                             |[Issue#936]( https://github.com/dragonwell-project/dragonwell11/issues/936)|
+|[Misc] update version of upload-artifact in gha                                                        |[Issue#932]( https://github.com/dragonwell-project/dragonwell11/issues/932)|
+|[Wisp] prevent running time-related case in debug mode                                                 |[Issue#901]( https://github.com/dragonwell-project/dragonwell11/issues/901)|
+|[JIT] enable polymorphic inlining and devirtualization                                                 |[Issue#917]( https://github.com/dragonwell-project/dragonwell11/issues/917)|
+|[Wisp] improve NIO testcase for wisp                                                                   |[Issue#925]( https://github.com/dragonwell-project/dragonwell11/issues/925)|
+|[JIT] Backport 8318446: C2: optimize stores into primitive arrays by combining values into larger store|[Issue#920]( https://github.com/dragonwell-project/dragonwell11/issues/920)|
+|[Wisp] fix testcase WispUdpSocketImpl                                                                  |[Issue#900]( https://github.com/dragonwell-project/dragonwell11/issues/900)|
+|[Misc] Take VMoptions set in jtreg to LingeredApp                                                      |[Issue#904]( https://github.com/dragonwell-project/dragonwell11/issues/904)|
+|[Backport] 8257919: profiling info didn't change after                                                 |[Issue#903](https://github.com/dragonwell-project/dragonwell11/issues/903) |
+|[Misc] Backport JDK-8216539 to fix Basic.java intermittent fails                                       |[Issue#908]( https://github.com/dragonwell-project/dragonwell11/issues/908)|
+|[Misc] Backport JDK-8327650 to fix StressNativeSignal.java intermittent fails                          |[Issue#908]( https://github.com/dragonwell-project/dragonwell11/issues/908)|
+|[Misc] Fix CodecacheMemoryCheck.sh fails with -Xcomp -XX:-TieredCompilation by fastdebug build         |[Issue#906]( https://github.com/dragonwell-project/dragonwell11/issues/906)|
+|[Misc] Support jmh tests                                                                               |[Issue#898]( https://github.com/dragonwell-project/dragonwell11/issues/898)|
+|[Backport] 18309: Backport fix of jdk-8180450                                                          |[Issue#893]( https://github.com/dragonwell-project/dragonwell11/issues/893)|
+|[Runtime] CRaC: add @requires for testcases                                                            |[Issue#887]( https://github.com/dragonwell-project/dragonwell11/issues/887)|
+|[Runtime] CRaC: add @requires for testcases                                                            |[Issue#887]( https://github.com/dragonwell-project/dragonwell11/issues/887)|
+|[Runtime] CRaC: fix compile error in Alpine Linux                                                      |[Issue#883]( https://github.com/dragonwell-project/dragonwell11/issues/883)|
+|[Runtime] CRaC: fix compile error in Alpine Linux                                                      |[Issue#883]( https://github.com/dragonwell-project/dragonwell11/issues/883)|
+
+
 # 11.0.25.22
 ```
 openjdk version "11.0.25.22" 2024-10-15

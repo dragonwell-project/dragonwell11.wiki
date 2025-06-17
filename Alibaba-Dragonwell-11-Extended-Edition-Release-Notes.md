@@ -1,3 +1,21 @@
+# 11.0.27.24
+```
+openjdk version "11.0.27.24" 2025-04-15
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.27.24+6-GA (build 11.0.27.24+6)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.27.24+6-GA (build 11.0.27.24+6, mixed mode)
+
+```
+## Feature
+### Runtime
+#### Wisp
+- Fix a thread leak problem when wisp is off
+## Commit logs
+|                       summary                       |                                    cr                                     |
+|-----------------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                                |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Misc] Backport JDK-8336928 and JDK-8338402 to fix CI|[Issue#944]( https://github.com/dragonwell-project/dragonwell11/issues/944)|
+|[Wisp] thread leak when wisp off                     |[Issue#941]( https://github.com/dragonwell-project/dragonwell11/issues/941)|
+
 # 11.0.26.23
 ```
 openjdk version "11.0.26.23" 2025-01-21

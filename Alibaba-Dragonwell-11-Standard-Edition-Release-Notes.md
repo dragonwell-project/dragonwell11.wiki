@@ -1,3 +1,16 @@
+# 11.0.28.24
+```
+openjdk version "11.0.28.24" 2025-07-15
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition)-11.0.28.24+6-GA (build 11.0.28.24+6)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition)-11.0.28.24+6-GA (build 11.0.28.24+6, mixed mode)
+
+```
+## Commit logs
+|       summary       |                                    cr                                     |
+|---------------------|---------------------------------------------------------------------------|
+|[Misc] Update version|[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+
+
 # 11.0.27.23
 ```
 openjdk version "11.0.27.23" 2025-04-15

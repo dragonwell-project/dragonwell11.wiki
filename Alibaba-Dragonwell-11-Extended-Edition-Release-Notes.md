@@ -1,3 +1,19 @@
+# 11.0.28.25
+```
+openjdk version "11.0.28.25" 2025-07-15
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.28.25+6-GA (build 11.0.28.25+6)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.28.25+6-GA (build 11.0.28.25+6, mixed mode)
+
+```
+## Commit logs
+|                 summary                  |                                    cr                                     |
+|------------------------------------------|---------------------------------------------------------------------------|
+|[Wisp] fix trace related testcase for wisp|[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+
+
 # 11.0.27.24
 ```
 openjdk version "11.0.27.24" 2025-04-15

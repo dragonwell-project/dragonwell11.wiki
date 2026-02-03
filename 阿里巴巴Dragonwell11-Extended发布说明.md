@@ -7,6 +7,23 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (
 ```
 ## 特性
 ## 提交记录
+|         summary          |                                                                       cr                                                                        |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+|[Misc] Update version     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)                                                                      |
+|disable warnings as errors|[CR#105a9b6c23999a6896a31adc8214f5c962d16764](https://github.com/dragonwell-project/dragonwell11/commit/105a9b6c23999a6896a31adc8214f5c962d16764)|
+|[Misc] Fix windows build  |[Issue#957]( https://github.com/dragonwell-project/dragonwell11/pull/957)                                                                        |
+
+
+
+# 11.0.29.26
+```
+openjdk version "11.0.29.26" 2025-10-21
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (build 11.0.29.26+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (build 11.0.29.26+7, mixed mode)
+
+```
+## 特性
+## 提交记录
 |                 summary                  |                                    cr                                     |
 |------------------------------------------|---------------------------------------------------------------------------|
 |[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|

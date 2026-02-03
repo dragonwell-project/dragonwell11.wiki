@@ -10,7 +10,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (
 |         summary          |                                                                       cr                                                                        |
 |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 |[Misc] Update version     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)                                                                      |
-|disable warnings as errors|[CR#105a9b6c23999a6896a31adc8214f5c962d16764](https://github.com/dragonwell-project/dragonwell11/commit/105a9b6c23999a6896a31adc8214f5c962d16764)|
 |[Misc] Fix windows build  |[Issue#957]( https://github.com/dragonwell-project/dragonwell11/pull/957)                                                                        |
 
 
@@ -27,15 +26,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (
 |                 summary                  |                                    cr                                     |
 |------------------------------------------|---------------------------------------------------------------------------|
 |[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
-|[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
 |[Misc] Fix windows build                  |[Issue#957]( https://github.com/dragonwell-project/dragonwell11/pull/957)  |
-|[Wisp] fix trace related testcase for wisp|[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Wisp] fix trace related testcase for wisp|[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
 
 
 # 11.0.28.25
@@ -49,7 +40,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.28.25+6-GA (
 |                 summary                  |                                    cr                                     |
 |------------------------------------------|---------------------------------------------------------------------------|
 |[Wisp] fix trace related testcase for wisp|[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
-|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
 |[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
 |[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
 

@@ -1,3 +1,26 @@
+# 11.0.29.26
+```
+openjdk version "11.0.29.26" 2025-10-21
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (build 11.0.29.26+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.29.26+7-GA (build 11.0.29.26+7, mixed mode)
+
+```
+## Feature
+## Commit logs
+|                 summary                  |                                    cr                                     |
+|------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[Misc] Fix windows build                  |[Issue#957]( https://github.com/dragonwell-project/dragonwell11/pull/957)  |
+|[Wisp] fix trace related testcase for wisp|[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix trace related testcase for wisp|[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Wisp] fix testcases related to trace     |[CR#953]( https://github.com/dragonwell-project/dragonwell11/pull/953)     |
+|[Misc] Update version                     |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+
+
 # 11.0.28.25
 ```
 openjdk version "11.0.28.25" 2025-07-15

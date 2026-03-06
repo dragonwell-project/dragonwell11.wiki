@@ -1,3 +1,23 @@
+# 11.0.30.27
+```
+openjdk version "11.0.31.27" 2026-04-21
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.30.27+7-GA (build 11.0.31.27+7)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.30.27+7-GA (build 11.0.31.27+7, mixed mode)
+
+```
+## 特性
+### JIT
+#### AI-Ext
+- 支持 AI Extension（AI 增强版）特性，专为 AI、大数据场景设计，可将 Spark TPC-DS 性能提升 5%+。
+## 提交记录
+|                   summary                   |                                    cr                                     |
+|---------------------------------------------|---------------------------------------------------------------------------|
+|[Misc] Update version                        |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+|[JIT] Mark AI-Extension unit test as flagless|[Issue#977]( https://github.com/dragonwell-project/dragonwell11/issues/977)|
+|[JIT] Introduce AI-Extension                 |[Issue#970]( https://github.com/dragonwell-project/dragonwell11/issues/970)|
+|[Misc] Revert "disable warnings as errors"   |[Issue#973]( https://github.com/dragonwell-project/dragonwell11/issues/973)|
+
+
 # 11.0.29.26
 ```
 openjdk version "11.0.29.26" 2025-10-21

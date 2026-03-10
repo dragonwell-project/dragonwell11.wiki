@@ -5,6 +5,7 @@
     * [User Guide](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-User-Guide)
     * [Standard Edition Release Notes](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Standard-Edition-Release-Notes)
     * [Extended Edition Release Notes](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Extended-Edition-Release-Notes)
+    * [Dragonwell 11 AI‐Extension User Guide](https://github.com/dragonwell-project/dragonwell11/wiki/Dragonwell-11-AI%E2%80%90Extension-User-Guide)
     * [FAQ](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-FAQ)
     * [Alibaba-Dragonwell-Support](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-Support)
     * [Alibaba-Dragonwell-Actions-Support](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell11-Actions-Support)

@@ -1,3 +1,17 @@
+# 11.0.32.29
+```
+openjdk version "11.0.32.29" 2026-07-21
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.32.29+9-GA (build 11.0.32.29+9)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.32.29+9-GA (build 11.0.32.29+9, mixed mode)
+
+```
+## 提交记录
+|                      summary                      |                                                                                                    cr                                                                                                    |
+|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[Misc] Update version                              |[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)                                                                                                                               |
+|[Misc] 8241881: Restore missing ZGC JFR event names|[Issue#993](https://github.com/dragonwell-project/dragonwell11/issues/993)](https://github.com/dragonwell-project/dragonwell11/issues/993](https://github.com/dragonwell-project/dragonwell11/issues/993))|
+
+
 # 11.0.31.28
 ```
 openjdk version "11.0.31.28" 2026-04-21

@@ -1,5 +1,18 @@
 # 11.0.33.1.30+1
 ```
+openjdk version "11.0.33.1.30" 2026-11-17
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.33.1.30+1-GA (build 11.0.33.1.30+1)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.33.1.30+1-GA (build 11.0.33.1.30+1, mixed mode)
+
+```
+## 提交记录
+|       summary       |                                    cr                                     |
+|---------------------|---------------------------------------------------------------------------|
+|[Misc] Update version|[Issue#225]( https://github.com/dragonwell-project/dragonwell11/issues/225)|
+
+
+# 11.0.33.1.30+1
+```
 openjdk version "11.0.33.1" 2026-11-17
 OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition)-11.0.33.1+30-GA (build 11.0.33.1+30)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition)-11.0.33.1+30-GA (build 11.0.33.1+30, mixed mode)
